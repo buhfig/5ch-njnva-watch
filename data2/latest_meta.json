@@ -1,31 +1,31 @@
 {
   "target": "AIチャット総合",
   "subback_url": "https://krsw.5ch.io/ai/subback.html",
-  "fetched_at_utc": "2026-12-04T15:50:11+00:00",
+  "fetched_at_utc": "2026-12-05T15:50:10+00:00",
   "thread_count": 2,
   "threads": [
     {
-      "title": "33: 【ChatGPT】AIチャット総合 61【Gemini・Claude】 (92)",
-      "thread_id": "1791324527",
-      "thread_url": "https://krsw.5ch.io/test/read.cgi/ai/1791324527/",
-      "dat_url": "https://krsw.5ch.io/ai/dat/1791324527.dat",
-      "last_res": 92,
-      "previous_last_res": 90,
-      "new_res_start": 91,
-      "new_res_end": 92,
-      "new_res_count": 2
-    },
-    {
-      "title": "7: 【ChatGPT】AIチャット総合 66【Gemini・Claude】 (993)",
+      "title": "18: 【ChatGPT】AIチャット総合 66【Gemini・Claude】 (1002)",
       "thread_id": "1795757881",
       "thread_url": "https://krsw.5ch.io/test/read.cgi/ai/1795757881/",
       "dat_url": "https://krsw.5ch.io/ai/dat/1795757881.dat",
-      "last_res": 993,
-      "previous_last_res": 909,
-      "new_res_start": 910,
-      "new_res_end": 993,
-      "new_res_count": 84
+      "last_res": 1002,
+      "previous_last_res": 993,
+      "new_res_start": 994,
+      "new_res_end": 1002,
+      "new_res_count": 9
+    },
+    {
+      "title": "1: AIチャット総合 67 (121)",
+      "thread_id": "1796406478",
+      "thread_url": "https://krsw.5ch.io/test/read.cgi/ai/1796406478/",
+      "dat_url": "https://krsw.5ch.io/ai/dat/1796406478.dat",
+      "last_res": 121,
+      "previous_last_res": 0,
+      "new_res_start": 1,
+      "new_res_end": 121,
+      "new_res_count": 121
     }
   ],
-  "new_res_count_total": 86
+  "new_res_count_total": 130
 }
