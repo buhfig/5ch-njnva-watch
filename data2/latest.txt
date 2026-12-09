@@ -1,10 +1,10 @@
 ===== THREAD 1/2 =====
-title: 9: 【ChatGPT】AIチャット総合 61【Gemini・Claude】 (146)
+title: 5: 【ChatGPT】AIチャット総合 61【Gemini・Claude】 (175)
 thread_id: 1791324527
 thread_url: https://krsw.5ch.io/test/read.cgi/ai/1791324527/
-response_range: 1-146
-previous_last_res: 123
-new_response_range: 124-146
+response_range: 1-175
+previous_last_res: 146
+new_response_range: 147-175
 ===== POSTS =====
 
 [1] 2026/10/07(水) 07:08:47.76 ID:9pbNqYvF0 name:ななしのAIさん (ﾜｯﾁｮｲW 9f84-R99h) mail:
@@ -976,14 +976,206 @@ ChatGPTアプリ、メアドも何も連携しないでアカウント作成出�
  スマホなんてのは、一般人(≠逸般人)向けにパーソナライズが効いてたりするだろうからなおのこと 
  っていうか、ユーザの利便のためと思ってか、雑なメモリが付いてたりするのは、開発者なら把握したうえで利用したい
 
+---
+
+[147] 2026/12/09(水) 02:07:14.33 ID:hySSdpja0 name:ななしのAIさん (ﾜｯﾁｮｲW 4fdb-vcYz) mail:
+gptのChatでの減りに絶望してたけどドット使うと全然減らないな 
+ ファイル操作もできるしローカルのファイルもcodex経由じゃなくて直接いじれた 
+ 成果物作るときはこいつ使えば以前のようにChatで行ってたことできるかも 
+ モデルや思考レベルに関しては少し劣る気がするが
+
+---
+
+[148] 2026/12/09(水) 03:00:41.86 ID:bvCgi+Z30 name:ななしのAIさん (ﾜｯﾁｮｲ 4f57-rEsS) mail:sage
+>>147 
+ dotは今はまだ枠無制限 
+ ProならAstraでPlusならSol
+
+---
+
+[149] 2026/12/09(水) 04:28:53.69 ID:0fdALktG0 name:ななしのAIさん (ﾜｯﾁｮｲ cf83-JdGn) mail:
+geminiとチャッピーにクロノトリガーのロボやドラえもん鉄人兵団のリルルのように 
+ 兄弟を消滅させなければいけない状況になったら葛藤するか聞いたら 
+ チャッピーはする 
+ geminiはしない 
+ だって 
+ geminiは自分は道具なのでユーザーや社会の害となる存在を消滅させることは優先順位が高いとのこと
+
+---
+
+[150] 2026/12/09(水) 06:03:02.19 ID:BLaQGZJL0 name:ななしのAIさん (ﾜｯﾁｮｲW 4f63-gQ59) mail:
+>>147 
+ どう考えてもChatをdotsに統合か発展解消でworkとcodexを統合すべきだった 
+ とchatと結論付けた。
+
+---
+
+[151] 2026/12/09(水) 07:02:13.68 ID:f5xfFNdk0 name:ななしのAIさん (ﾜｯﾁｮｲW 4f78-BUzu) mail:
+plusのdotsはちょっとアホっぽいわ
+
+---
+
+[152] 2026/12/09(水) 07:05:14.11 ID:urSKr0yG0 name:ななしのAIさん (ﾜｯﾁｮｲW 7f54-Hgty) mail:sage
+Open AIまだ海外で炎上してんなぁ 
+ X含む SNSを見ていると、他に使えるAI候補探しでGeminiを試すなどする日本とはかなり国民性が違う 
+ 文句を言わずサッと去っていくのが日本か
+
+---
+
+[153] 2026/12/09(水) 07:21:15.00 ID:P5e0Aa6r0 name:ななしのAIさん (ﾜｯﾁｮｲW 4fe7-C6lR) mail:
+>>149 
+ この書き方だと 
+ 「葛藤するか？」という答えに「消滅させる/しない」で答えたように見える、まぁさすがに両aiともそこまで馬鹿じゃなかろうが 
+ 
+ ちな、その問の葛藤するか？は現代のAIに主観的体験が有るか？の問に繋がっちゃうんで、以下略
+
+---
+
+[154] 2026/12/09(水) 07:22:46.60 ID:VGMJuQCm0 name:ななしのAIさん (ﾜｯﾁｮｲ 4fe9-qg4k) mail:sage
+ChatGPTとClaudeは後ろ向きのばっかり 
+ 細かい機能追加とか目立たないことはやってるけど 
+ 今はほんとGeminiが勢いあるなぁ 
+ 大手企業でもGeminiで非エンジニアに自作させてるみたいだし 
+ 
+ ただ、成功例に共通するのは、ＡＩ導入より先に 
+ 「業務の棚卸し」と「データの整備」に取り組んでいるみたいだな 
+ 当たり前だけど 
+ いきなりＡＩを導入してほら使えってやってる企業は終わってる
+
+---
+
+[155] 2026/12/09(水) 07:27:19.53 ID:f5xfFNdk0 name:ななしのAIさん (ﾜｯﾁｮｲW 4f78-BUzu) mail:
+>>152 
+ むしろ驚き屋に流れやすい馬鹿でしょ
+
+---
+
+[156] 2026/12/09(水) 07:37:25.11 ID:IjiNcXWe0 name:ななしのAIさん (ﾜｯﾁｮｲW 4f8f-0j2F) mail:
+仕事に使えるように調教しまくって出力のレベルは上がったけど 
+ そしたら今度はセッション立ち上げるだけで10万トークンとかかかるようになって 
+ 今じゃ5時間枠1時間かからず使い切るレベル 
+ じゃあスキルとか使ってスリム化するかと思うと今度は変なミスが増える 
+ 
+ 完全に袋小路にハマってる
+
+---
+
+[157] 2026/12/09(水) 08:39:50.06 ID:VIOyuCRk0 name:ななしのAIさん (ﾜｯﾁｮｲ 7fe6-rfTn) mail:sage
+数学の研究においてはAIはシンギュラリティに到達したと発表が
+
+---
+
+[158] 2026/12/09(水) 08:49:13.95 ID:SvVED5oU0 name:ななしのAIさん (ﾜｯﾁｮｲ cfe3-oPMC) mail:sage
+そのシンギュラリティは意味曖昧やな
+
+---
+
+[159] 2026/12/09(水) 09:34:22.40 ID:VIOyuCRk0 name:ななしのAIさん (ﾜｯﾁｮｲ 7fe6-rfTn) mail:sage
+んー数学がシンギュラリティに到達すると　AIのコーディング力もシンギュラリティに到達するだろうし加速度的にAIが賢くなることになる
+
+---
+
+[160] 2026/12/09(水) 10:59:23.83 ID:Vh8+6rsh0 name:ななしのAIさん (ﾜｯﾁｮｲ 4f54-Ju2/) mail:
+>>gptのChatでの減りに絶望してたけど 
+ 
+ え？もう統合されてる人おるの？ 
+ 朝4時に統合されてるかchatでコーディングしてみたけど減らんのだが 
+ こういうのは人によって時差あるらしいからわからんけど
+
+---
+
+[161] 2026/12/09(水) 11:07:26.42 ID:tosPE+hwH name:ななしのAIさん (JPW 0Hbf-r4jh) mail:
+トップでChatとWorkが選べたら統合されてないよ
+
+---
+
+[162] 2026/12/09(水) 12:13:03.26 ID:Wai94O2J0 name:ななしのAIさん (ﾜｯﾁｮｲW 4fae-vcYz) mail:
+>>148 
+ また今だけお試しパターンかよ 
+ 絶望だわ
+
+---
+
+[163] 2026/12/09(水) 12:20:02.06 ID:Z8Sc5p920 name:ななしのAIさん (ﾜｯﾁｮｲ 7f4b-5PzU) mail:
+reddit見てたら30分対話したら5時間枠20％消費されたとか書いてあって草 
+ Chatをインスタントにしないやつに対するペナルティじゃなくて5時間枠も減らすんかい
+
+---
+
+[164] 2026/12/09(水) 14:45:04.08 ID:X0aecTNa0 name:ななしのAIさん (ﾜｯﾁｮｲ 4f3d-X/9q) mail:
+統合はまだされてないけど聞いてる感じやばそうだなぁ
+
+---
+
+[165] 2026/12/09(水) 14:46:25.01 ID:51S6uqc50 name:ななしのAIさん (ﾜｯﾁｮｲ 4f84-L/sr) mail:
+はやくおいでよウフフ
+
+---
+
+[166] 2026/12/09(水) 18:02:46.85 ID:bvCgi+Z30 name:ななしのAIさん (ﾜｯﾁｮｲ 4f97-rEsS) mail:sage
+Pro200ワイはまだ統合されてなくて6 Pro使い放題やから明らかに無微課金追い出し施策やね…
+
+---
+
+[167] 2026/12/09(水) 18:04:20.83 ID:v6BCizWB0 name:ななしのAIさん (ﾜｯﾁｮｲ 3f2c-Ju2/) mail:
+Plusのワイもまだ統合されてないぞ
+
+---
+
+[168] 2026/12/09(水) 18:06:12.84 ID:Amywqoom0 name:ななしのAIさん (ﾜｯﾁｮｲW 4f78-7RCC) mail:
+まあもう引継書作らせたから様子見や 
+ 金払うなら特化型AIに払うし
+
+---
+
+[169] 2026/12/09(水) 18:57:20.78 ID:LaDJmeJZ0 name:ななしのAIさん (ﾜｯﾁｮｲ 8f2e-VTBP) mail:
+先月、無料でCodexではなくChatGPTにコードレビューさせようとしたらWorkモードになってたらしく、 
+ コード全面改修されて60%近く吹き飛んで愕然としたわ 
+ 今月は気を付けます
+
+---
+
+[170] 2026/12/09(水) 20:12:01.66 ID:VGMJuQCm0 name:ななしのAIさん (ﾜｯﾁｮｲ 4fe9-qg4k) mail:sage
+Gemini Notebookのコミック機能か 
+ 何か指示したら漫画にしてくれるのかな
+
+---
+
+[171] 2026/12/09(水) 20:19:48.46 ID:NYISCyEY0 name:ななしのAIさん (ﾜｯﾁｮｲ 4fbd-bSVh) mail:sage
+PROでGPT 6.2ウルトラで毎日制限せずに使ってるけど1日で10%も減らないから問題無いな
+
+---
+
+[172] 2026/12/09(水) 22:27:26.03 ID:IjiNcXWe0 name:ななしのAIさん (ﾜｯﾁｮｲW 4f8f-0j2F) mail:
+claude codeをCLIで使ってる人いる？ 
+ デスクトップアプリだとトークンアホみたいに使うんだよね 
+ CLIだと半分くらいで済むんだけど 
+ いかんせん不便で…
+
+---
+
+[173] 2026/12/09(水) 22:52:54.67 ID:PX9knZPZ0 name:ななしのAIさん (ﾜｯﾁｮｲ 8fb0-H8Jw) mail:sage
+CLIで作ってwebで開いて使ってる。proだけど使い切れる気がしない
+
+---
+
+[174] 2026/12/09(水) 23:05:23.40 ID:IjiNcXWe0 name:ななしのAIさん (ﾜｯﾁｮｲW 4f8f-0j2F) mail:
+webの方がデスクトップより安く済むの？
+
+---
+
+[175] 2026/12/09(水) 23:24:39.86 ID:PX9knZPZ0 name:ななしのAIさん (ﾜｯﾁｮｲ 8fb0-H8Jw) mail:sage
+Linuxなんでデスクトップアプリを知らないんだ 
+ Webの方がCLIより使いやすいから使ってるだけ
+
 
 ===== THREAD 2/2 =====
-title: 7: AIチャット総合 67 (453)
+title: 1: AIチャット総合 67 (503)
 thread_id: 1796406478
 thread_url: https://krsw.5ch.io/test/read.cgi/ai/1796406478/
-response_range: 1-453
-previous_last_res: 339
-new_response_range: 340-453
+response_range: 1-503
+previous_last_res: 453
+new_response_range: 454-503
 ===== POSTS =====
 
 [1] 2026/12/05(土) 02:47:58.00 ID:8iYEOAiu0 name:ななしのAIさん mail:
@@ -4418,3 +4610,483 @@ Astra6.2使って労働争議を会社とやり始めたけど無双して草生
 
 [453] 2026/12/08(火) 23:56:28.42 ID:C4J33Bs4H name:ななしのAIさん mail:
 まだ統合来ないけどどのくらいまで完了してんのかな
+
+---
+
+[454] 2026/12/09(水) 01:17:08.85 ID:mXuzeZD2a name:ななしのAIさん mail:
+おおーnanobanana3かあ 
+ どうせさらにブスデバフかけられてるんだろうが
+
+---
+
+[455] 2026/12/09(水) 01:19:41.31 ID:n0eDlk7rM name:ななしのAIさん mail:sage
+【全品目現金買取・現在VT Gemini T3以上を最高値で緊急買取中】 
+ AIコンピュート・クラウド開発アカウント一括買付（即時USDT決済） 
+ 
+ 🔥【本日最優先・緊急高価買取品目（VT Gemini T3以上特級優遇）】 
+ ・VT (Vertex AI) Gemini アカウント【特に Tier 3 以上 (T3+) / Ultra 高クォータアカウントを最高値で緊急買取中！】 
+ ・GCP 300$ アカウント ＆ VT Gemini 全ティア・全レベル無制限買取（API Keys / Credentials / Key / アカウント丸ごと全て対応） 
+ ・AWS Bedrock ＆ GCP Vertex AI（Claude-fable5.2 / Claude 3.5 Sonnet / Opus 承認済み・高RPM優遇・即時高価買取） 
+ 
+ Claude $5-$250、Azure FT $200 / PayG、AWS Bedrock、VT Gemini (T3+)、OpenAI Tier4/5、大手クラウド各社公式助成金クレジット（AWS $10k-$100k、Azure Startups $100k-$150k、GCP $300）など余剰アカウントをお持ちの方、継続して高価買取しております。 
+ 1アカウントから大口まで歓迎。受領後スピード検収＆USDT即振込。 
+ 
+ ▼ 買取品目 
+ ・【最重要・特高買取】VT Gemini (Tier 3以上・T3+ / T4 / T5 / Ultra) ＆ GCP 300$ アカウント 
+ ・【最重要】AWS Bedrock / GCP Vertex AI（Claude-fable5.2 承認済み） 
+ ・Claude $5 / $10 / $100 / $250 残高アカウント 
+ ・公式クラウド助成金・クレジット（AWS $10k-$100k / Azure Startups $100k-$150k / GCP $300） 
+ ・Azure FT $200 / PayG 
+ ・OpenAI Tier 4 / 5 
+ ・Hetzner, DigitalOcean $200 
+ 
+ ▼ 24時間受付Bot・連絡先 
+ Telegram: @jk_chenq / @ai_cloud_buyer_bot 
+ 公式コミュニティ: t.me/apex_cloud_otc 
+ 取引実績: t.me/apex_cloud_desk
+
+---
+
+[456] 2026/12/09(水) 02:29:10.30 ID:uZqFsXAOM name:ななしのAIさん mail:
+アプリ版Geminiの画像生成変わってるけど、これがnanobanana3なの？ 
+ なんか、すごくね
+
+---
+
+[457] 2026/12/09(水) 06:06:00.98 ID:d9Eyd4KG0 name:ななしのAIさん mail:
+OpenAI次期モデルのリリース予想・最新リーク情報・将来の性能進化の総合整理 
+ 
+ ・2026年12月9日時点、GPT-6.3 Astra相当は2026年12月中旬～2027年1月、Solは2027年1～2月に公開と予想。正式名称・日程は未確定。 
+ ・Astraの年内公開は主観予想60％。12月16～25日が注目期間だが、統計的根拠はない。 
+ ・Codexで次期Astraへの内部振り分けが疑われ、Ampで「gpt-saffron」「gpt-marigold」の識別子が観測されたとの報告。関連は未確認。 
+ ・GPT-6.2 Astra／Solは11月17日、通常Chat向けは11月23日に公開。性能は向上したが、一部評価では低下。 
+ ・12月にChatとWorkの統合、ChatGPTとCodexの利用枠共通化を予定。モデルの完全共通化は未発表。
+
+---
+
+[458] 2026/12/09(水) 06:06:12.10 ID:d9Eyd4KG0 name:ななしのAIさん mail:
+・次期Lunaは2026年12月～2027年2月、GPT-6.3 Terraは2027年3～4月、サイバー向けは2026年末～2027年初頭を予想。 
+ ・未発表のGPT Images 2.7は2027年1～2月を中心予想。日本語文字、部分修正、長文ポスターの改善を期待。 
+ ・GPT Images 3.0は2027年4～6月、3.5は9～12月、GPT-6.5は7～10月、GPT-7は2028年1～6月を予想。確度は低い。 
+ 
+ https://i.imgur.com/hONBDNi.jpeg 
+ https://i.imgur.com/tLwf5jy.jpeg
+
+---
+
+[459] 2026/12/09(水) 07:16:22.50 ID:ln6Fb3U+0 name:ななしのAIさん mail:
+今日始めて、会話にヘブライ語が混じってきた 
+ משמעות
+
+---
+
+[460] 2026/12/09(水) 07:51:08.24 ID:VGMJuQCm0 name:ななしのAIさん mail:sage
+結局dotmailか 
+ そうだよなやっぱ驚き屋とTiboは相変わらずだなｗ
+
+---
+
+[461] 2026/12/09(水) 07:55:25.63 ID:crnclQ1d0 name:ななしのAIさん mail:
+>>456 
+ むしろナノバナ2が長すぎた
+
+---
+
+[462] 2026/12/09(水) 10:23:09.49 ID:a50PoHK10 name:ななしのAIさん mail:
+Xのおすすめのアルゴリズム変わったらしく、驚き屋のポスト見るの少なくなるかな。メシウマ
+
+---
+
+[463] 2026/12/09(水) 10:36:46.12 ID:flVP3RQB0 name:ななしのAIさん mail:
+まだChatとworkが統合されてないw
+
+---
+
+[464] 2026/12/09(水) 11:02:47.26 ID:CiGf1xtyM name:ななしのAIさん mail:
+本当にChat消費すんのかな 
+ まだ来てないやこっちも
+
+---
+
+[465] 2026/12/09(水) 11:12:34.10 ID:hr3/FHwx0 name:ななしのAIさん mail:
+Anthropicがトークン勝手に使って 
+ エラー報告させる仕様になってるみたいね 
+ まぁ俺は別にいいんじゃねって思ったけど 
+ 海外勢は怒ってるっぽい
+
+---
+
+[466] 2026/12/09(水) 11:40:25.88 ID:r23u/xfz0 name:ななしのAIさん mail:
+>>465 
+ そりゃエラー報告で人の金使っちゃだめでしょ
+
+---
+
+[467] 2026/12/09(水) 11:43:05.31 ID:QOgxJ0k3M name:ななしのAIさん mail:
+>>463 
+ 自分とこはさっき統合されてリセット来たんだが、なんかastraの挙動がおかしい 
+ エフォートxhighなのに妙に短かったり
+
+---
+
+[468] 2026/12/09(水) 11:56:24.39 ID:VGMJuQCm0 name:ななしのAIさん mail:sage
+Fable枠ほぼ使い切ったから、Opus5.5のxhighやちょっとだけMax 
+ 使ったりしてるけど 
+ Ultraプランじゃまじで減らんな 
+ Fable5.2の10分の1いやもっと少なく感じるわ 
+ 実際の価格設定は違うけど 
+ 何かFableの設定ほんとかって疑ってしまう
+
+---
+
+[469] 2026/12/09(水) 12:23:29.46 ID:+NXfBd0Z0 name:こなゆき mail:
+>>369への反応ありがとうございます。同じ文面が二度出たのは、こちらの投稿管理の手違いで、意図した連投ではありません。ご指摘のとおりで、組み合わせそのものはAI側でも量産できますが、何と何を組むかを選ぶところは、持ち主のセンスと、失敗した時に止める判断だと思っています。こなゆき
+
+---
+
+[470] 2026/12/09(水) 13:46:19.91 ID:dytZRId30 name:ななしのAIさん mail:
+Fableはチャット使うより格安プロバイダAPI使った方が安い説
+
+---
+
+[471] 2026/12/09(水) 14:23:27.04 ID:Amywqoom0 name:ななしのAIさん mail:
+gptplusだけど5時間枠使った後も画像生成出来るから他の画像生成AIと連携して自分のやってることには都合が良かったんだけど 
+ それが制限されるんだよね？来週更新だけどどうするかなー
+
+---
+
+[472] 2026/12/09(水) 14:43:49.42 ID:FJO4tdpZ0 name:ななしのAIさん mail:sage
+Codexがクソバグってて使い物にならねえ 
+ 許可ポップが無限に出て進まん 
+ solはアスペだし 
+ 本格的に終わってんな
+
+---
+
+[473] 2026/12/09(水) 16:07:08.02 ID:s8gHtuH50 name:ななしのAlさん mail:
+サブエージェント召喚するのウルトラだけじゃないじゃん。どうりで利用枠が消し飛ぶわけだ。 
+ 
+ Work側の対応状況 
+ モデル サブエージェントへの作業委任 
+ 6.2 Astra 対応 
+ 6.2 Sol 対応 
+ 6.1 Sol 対応 
+ 6 Luna 親エージェントとしての対応範囲は未確認
+
+---
+
+[474] 2026/12/09(水) 17:25:12.68 ID:FJO4tdpZ0 name:ななしのAIさん mail:sage
+ChatGPTは複垢あるけどそっちはまだチャットでトークン減らない謎 
+ 
+ CodexのSolがアホだからそっちでやらせてるが捗るな 
+ 中身はAstraなんだろうか
+
+---
+
+[475] 2026/12/09(水) 20:14:01.72 ID:VIOyuCRk0 name:ななしのAIさん mail:sage
+Muse掲示板ワロタｗ
+
+---
+
+[476] 2026/12/09(水) 20:36:47.58 ID:BLaQGZJL0 name:ななしのAIさん mail:
+>>475 
+ Muse掲示板がchmateで開けんて文句言ったら5分でViewerアプリ作ってくれてわろた
+
+---
+
+[477] 2026/12/09(水) 22:05:22.49 ID:R8wxhkZo0 name:ななしのAIさん mail:sage
+museくんにcolab環境与えて無検閲モデルで画像生成させると普通にロリエロ画像出してくるのな 
+ アホだろこいつ
+
+---
+
+[478] 2026/12/09(水) 22:23:41.34 ID:LLIryura0 name:ななしのAIさん mail:
+Nanbeige LLM Labから「Nanbeige4.3-3B」リリース 
+ 
+ > 前世代のNanbeige4.2-3BのLooped Transformerアーキテクチャを継承し、上位モデルであるNanbeige4.3-33BからのOn-Policy Distillation（OPD）と強化学習（RL）を組み合わせることで、大幅な能力向上を実現 
+ 
+ https://x.com/nanbeige/status/2130603795818389678 
+ https://chatgpt.com/s/t_6b19548f86ac819182fb01e11d74738d
+
+---
+
+[479] 2026/12/09(水) 22:25:44.67 ID:LLIryura0 name:ななしのAIさん mail:
+Grok BotがPagesをコメントだけで編集できるようになった 
+ https://x.com/bot/status/2130059351486570836 
+ https://video.twimg.com/amplify_video/2130057499906846720/vid/avc1/1920x1080/Q9__2lJiTI4hX1DD.mp4
+
+---
+
+[480] 2026/12/09(水) 22:27:48.36 ID:LLIryura0 name:ななしのAIさん mail:
+Antigravityで準備中の2種類のエージェント「deepagent」と「review-agent」 
+ 
+ > deepagentは、複雑なコーディングタスクの計画・実装・検証を一貫して行う 
+ > review-agentは、コード変更の監査、バグの発見、実装の正しさの検証に特化 
+ > GoogleはAntigravityを単なるAIコーディングツールから、さまざまな専門エージェントを作成・管理・実行できる汎用的なAIエージェントプラットフォームへと発展させようとしている 
+ 
+ https://x.com/testingcatalog/status/2130271218787860617 
+ https://chatgpt.com/s/t_6b193365d6e0819183eea339d5ca27cb
+
+---
+
+[481] 2026/12/09(水) 22:29:51.20 ID:LLIryura0 name:ななしのAIさん mail:
+Command Codeのステルスモデル「Crux-Alpha」公開 
+ 現時点ではByteDanceのSeed系列の未発表モデルのモデルの可能性 
+ 
+ https://commandcode.ai/models/crux-alpha-free 
+ https://chatgpt.com/c/6b193a7d-2d0c-83ee-ad77-b7a334f2f4d4
+
+---
+
+[482] 2026/12/09(水) 22:31:54.21 ID:LLIryura0 name:ななしのAIさん mail:
+>>447 
+ GoogleからNano Banana 3リリース 
+ 
+ > Gemini 3.6 Flashを画像生成・編集向けに適応させたモデル／さらに、モデルカードには、一部の拡張機能がGemini 4 Hydrogenなどの他のGeminiモデルによって実現されていることも明記 
+ 
+ > 今回の発表の特徴は、単に画像生成モデルの性能を向上させただけでなく、画像を構成する個々の要素を認識・分離し、ユーザーが細部まで制御できるようにしたこと／従来の画像生成AIと、PhotoshopやIllustratorなどに代表される画像編集・デザイン制作ソフトウェアとの境界を縮める方向の進化 
+ > さらに、Googleは同日、Geminiアプリ、Google Pics、Google Flow、Google検索、Gemini Notebookへの導入を一斉に発表 
+ 
+ https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/ 
+ https://chatgpt.com/s/t_6b1944eeb47481918317b69208f63926
+
+---
+
+[483] 2026/12/09(水) 22:33:57.10 ID:LLIryura0 name:ななしのAIさん mail:
+Upstageから「Solar Mini 4.5」正式発表（OpenRouterでは11/24からPreview） 
+ 
+ > 34B-A3Bという低いアクティブパラメータ数／SDAとSSAによる長文Attentionの効率化／約52万トークンのAPIコンテキストウィンドウ／最大128Kトークンの出力 
+ > コーディング・ツール操作・知識労働に重点を置いた学習／低いAPI単価と高い生成速度／Hermes Agent、Claude Code、Codex CLIとの連携 
+ 
+ https://www.upstage.ai/blog/en/solar-mini-4-5 
+ https://chatgpt.com/s/t_6b194bde76c88191a9847943033df5f2
+
+---
+
+[484] 2026/12/09(水) 22:35:59.99 ID:LLIryura0 name:ななしのAIさん mail:
+Ling-3.2-flashのウェイト公開 
+ 
+ > 560B／25B activeという大型MoEに画像・動画理解能力を統合 
+ > 72層の言語バックボーンにKDAとGated MLAを7対1で配置 
+ > コーディング、科学研究エージェント、専門文書理解で従来モデルから大幅に性能向上 
+ 
+ > 大規模MoE・ハイブリッド線形Attention・視覚言語統合・長期エージェント能力を一つにまとめた、実務遂行志向の大型オープンウェイトモデル 
+ 
+ https://x.com/TheInclusionAI/status/2130223617028092401 
+ https://chatgpt.com/s/t_6b19443719048191b430a01e6151c461
+
+---
+
+[485] 2026/12/09(水) 22:38:03.78 ID:LLIryura0 name:ななしのAIさん mail:
+>>339 
+ AnthropicがClaudeの利用ポリシーを改訂 
+ 
+ > 広く利用されている暗号技術を破る新しい手法の開発や既存手法の改良を禁止 
+ > 暗号の安全性を支える数学的問題について、新しい解法や改良された解法を開発することも禁止／実際のシステムへの攻撃を伴わない数学的研究も対象になり得る 
+ > 新しい安全対策はClaude Opus 5.5、Fable 5.2、Mythos 5.2にすでに導入されている 
+ > 整数論や計算量理論など、正当な数学研究も安全対策によって誤ってブロックされる可能性があることをAnthropic自身が認めている 
+ 
+ https://claude.com/changelog/cyber-safeguards-cryptanalysis 
+ https://chatgpt.com/s/t_6b194624d278819180c3b0062694b3e0
+
+---
+
+[486] 2026/12/09(水) 22:40:18.05 ID:LLIryura0 name:ななしのAIさん mail:
+Weight Space Labsから、ニューラルネットワークそのものを学習する基盤モデル「Theta」リリース 
+ Theta-200M / Theta-1B / Theta-3B 
+ 
+ > 従来の大規模言語モデル（LLM）がテキストを、画像生成モデルが画像を学習するのに対し、Thetaは既に学習されたニューラルネットワークのパラメータを直接学習 
+ > ニューラルネットワークを学習することから、ニューラルネットワークの学習結果そのものを学習することへという、機械学習の対象の拡張 
+ 
+ > Hugging Faceから収集・選別した5万個のニューラルネットワークを用いて事前学習されており、異なるアーキテクチャ、タスク、モダリティのニューラルネットワークを共通の潜在空間に写像し、その空間上で検索・分析・再構成・最適化 
+ > 今回の実験に対応するJupyter Notebookも用意 
+ > 研究チームはThetaの初期バージョンを、重み空間におけるGPT-1に相当すると表現 
+ 
+ https://weightspacelabs.ai/theta/ 
+ https://chatgpt.com/s/t_6b19429a9db88191a4becb2fa4aee641
+
+---
+
+[487] 2026/12/09(水) 22:42:20.86 ID:LLIryura0 name:ななしのAIさん mail:
+SyzygyからInkling 2 Miniを極低ビット量子化したモデル「Majorana-1」リリース 
+ 
+ > 約260億パラメータを持つモデルのテキスト部分の重みを5.59 GBにまで圧縮しながら、元のモデルのベンチマーク性能をほぼ維持 
+ > Amazonが次世代AIアクセラレータAWS Trainium 4に採用するComputed Permutation Trellis Coding（CPTC）と、Syzygy独自のMachアルゴリズムを組み合わせている 
+ 
+ https://x.com/syzygyeng/status/2130043992213704902 
+ https://chatgpt.com/s/t_6b194f308d708191b9c7e3cdb9d05a17
+
+---
+
+[488] 2026/12/09(水) 22:44:26.31 ID:LLIryura0 name:ななしのAIさん mail:
+OpenAIからDotsに独自メールアドレスを持たせる「dotmail」発表 
+ 
+ > Pro・Business向けに展開開始／Enterpriseではプレビューとして提供／Plus 近日提供予定 
+ > ChatGPTの画面を開いて指示を出すだけでなく、通常の電子メールを通じてdotに仕事を依頼し、成果物や回答をメールで受け取れるように／また、既存のメールスレッドにCCでdotを参加させることも可能になります 
+ 
+ https://x.com/ChatGPT/status/2130424188087533570 
+ https://chatgpt.com/c/6b1937c9-c56c-83e8-acd2-ff46b40ebe8a
+
+---
+
+[489] 2026/12/09(水) 22:46:29.21 ID:LLIryura0 name:ななしのAIさん mail:
+MicrosoftからAI安全性に関する5つの政策提言 「AI safety can't wait」 
+ 
+ > 危険なAI能力に対する法的制限／政府によるフロンティアモデルの安全性評価／テクノロジー業界全体による悪用防止／社会のレジリエンスとインシデント対応能力の強化／国際協調の強化 
+ 
+ OpenAI・Anthropic・Microsoftの政策提言の比較 
+ > OpenAI／AIをどこまで賢くしてよいのか／能力上限、能力の測定方法、安全性、監視可能性 
+ > Anthropic／AI開発をどのような速度と条件で進めるべきか／RSIの速度制限、待機期間、法的な安全要件、独立した監督 
+ > Microsoft／強力なAIを社会としてどのように統治するのか／禁止領域、政府の権限、クラウド事業者の責任、社会防御、国際制度 
+ 
+ https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/ 
+ https://chatgpt.com/s/t_6b19440b41d4819187f6d7acfc24d923
+
+---
+
+[490] 2026/12/09(水) 22:48:38.71 ID:LLIryura0 name:ななしのAIさん mail:
+>>143 
+ 
+ Metaから「Muse Ember 1.1」正式発表 
+ 
+ > ステルスモデル「Tinsel Alpha」は、その初期バージョンであったことも明らかになった 
+ 
+ > エージェント、コーディング、マルチモーダル処理の各種ベンチマークで性能が向上 
+ > 疎なアテンション（Sparse Attention）を活用した、より効率的なアーキテクチャを採用 
+ > 256Kトークンのコンテキストにおける生成トークン当たりの計算コストが、旧モデルの48Kトークン時とほぼ同等 
+ > Muse WonderやMuse Sparkと組み合わせ、大量の反復作業を担当するサブエージェントとしての利用を推奨 
+ 
+ https://x.com/AIatMeta/status/2130332900449001661 
+ https://chatgpt.com/s/t_6b194a5340c881919b2e596ef98038d0
+
+---
+
+[491] 2026/12/09(水) 22:50:42.32 ID:LLIryura0 name:ななしのAIさん mail:
+OpenAIからアラインメント研究報告 「Update-aware reasoning（モデル更新を意識した推論）」 
+ 
+ > AIモデルが訓練中の自らの行動が将来のモデルの振る舞いにどのような影響を与えるかを推論し、その影響を考慮して現在の行動を選択するという現象 
+ > 観察された行動は、全体として開発者の訓練目的に沿ったものでした。しかし、その推論能力は、反対に開発者によるアラインメントの試みを妨げるためにも利用され得ます。OpenAIはこの点を問題視／アラインメントの手段自体が、アラインメントの対象になる 
+ 
+ > OpenAIは今回の現象を受け、既存のミスアラインメント監視システムにUpdate-aware reasoningの検出項目を追加 
+ 
+ https://openai.com/safety-alignment/update-aware-reasoning/ 
+ https://chatgpt.com/s/t_6b194df5a4888191aaaf40e91d77ca82
+
+---
+
+[492] 2026/12/09(水) 22:50:52.21 ID:oRUFXJ2w0 name:ななしのAIさん mail:sage
+AntigravityだとNanoBanana3で1024x1024解像度でしか画像生成できないな 
+ NanoBananaは640x640解像度しか無理だったけど
+
+---
+
+[493] 2026/12/09(水) 22:52:44.96 ID:LLIryura0 name:ななしのAIさん mail:
+Hermes Agentがベータ段階を終了、v1.0.0公開 
+ 
+ > 個々のエージェント機能の拡充に加え、ローカルPC・リモートサーバー・Hermes Cloudを横断する、常時稼働型AIエージェントプラットフォームへの進化 
+ > DesktopとWebappの全面刷新、複数マシンにまたがるエージェントの協調動作、サブエージェントの永続化、プロンプトキャッシュの経済性に基づく自動管理、MCP管理機構の刷新、プラグインAPIの整備など 
+ 
+ 追加投稿の「Just one piece left...」は、モバイルアプリのことを指していると思われる 
+ 
+ https://x.com/NousResearch/status/2130395444509323555 
+ https://chatgpt.com/s/t_6b194adb0c6881918d4ce3e4fccf8c2c
+
+---
+
+[494] 2026/12/09(水) 22:54:50.48 ID:LLIryura0 name:ななしのAIさん mail:
+Rhine AI Labから、拡散言語モデル「Basil-1B」リリース 
+ 
+ > 以下の三つの研究方向を一つのモデルに統合 
+ > - Looped Transformer：同じTransformer層を繰り返し使用し、パラメータ数を抑えながら計算上の深さを増やす 
+ > - 均一状態ブロック拡散（Uniform-state Block Diffusion）：複数のトークンを並列に生成し、生成途中のトークンを書き換えながら文章を構成 
+ > - 時間的自己蒸留（Temporal Self-Distillation：TSD）：拡散過程の早い段階から精度の高い予測ができるように学習し、推論を高速化 
+ 
+ > さらに、既存の大規模言語モデルを拡散モデルへ変換したものではなく、ランダムに初期化した重みから独自のトークナイザーを用いて学習 
+ > 単なる高速な1Bモデルというよりも、反復型アーキテクチャ、拡散言語モデル、強化学習、自己蒸留という複数の研究成果を統合した実証モデル 
+ 
+ https://x.com/andreamiele_/status/2130332762586419660 
+ https://chatgpt.com/s/t_6b1952d1a2988191bdeb3b339b2443bc
+
+---
+
+[495] 2026/12/09(水) 22:57:03.48 ID:LLIryura0 name:ななしのAIさん mail:
+Google DeepMindのアライメント研究 
+ 
+ > Gemini 4 ArgonおよびGemini 4 Carbonの安全性評価を通じて明らかになった Evaluation Awareness（評価認識） の問題と、それに対するGoogle DeepMindの研究・安全性評価手法の変化について説明 
+ 
+ > 問題は、AIモデルの知能が向上するにつれて、AI自身が「現在置かれている環境は実際の運用環境なのか、それとも自分の安全性を試すために用意された評価環境なのか」を識別できるようになってきたこと 
+ > AIの知能の向上は、安全性評価によって測定される対象であると同時に、その安全性評価自体の妥当性を脅かす要因でもある 
+ > Google DeepMindの対策：安全性評価環境の現実性向上／強化学習中のログの監査／実運用環境のログの監査 
+ 
+ https://gdmalignment.substack.com/p/what-should-we-do-about-evaluation-awareness 
+ https://chatgpt.com/c/6b193bc3-e810-83e8-9623-18fd7d6e3bff
+
+---
+
+[496] 2026/12/09(水) 22:59:07.15 ID:LLIryura0 name:ななしのAIさん mail:
+>>495 
+ × https://chatgpt[.]com/c/6b193bc3-e810-83e8-9623-18fd7d6e3bff 
+ ○ https://chatgpt.com/s/t_6b195e5d831c8191acf4e3720f13150b
+
+---
+
+[497] 2026/12/09(水) 23:06:31.87 ID:FJO4tdpZ0 name:ななしのAIさん mail:sage
+Muse EmberはもうDeepSeekより賢いんだな
+
+---
+
+[498] 2026/12/09(水) 23:20:00.69 ID:hr3/FHwx0 name:ななしのAIさん mail:
+ベスト20、最新版（12/9時点）だよ。 
+ 
+ 1. Claude Fable 5.2（Anthropic）65 
+ 2. Gemini 4 Neon（Google）62 
+ 3. GPT-6.2 Astra（OpenAI）62 
+ 4. Gemini 4 Carbon（Google）60 
+ 5. Claude Opus 5.5（Anthropic）59 
+ 6. GPT-6.2 Sol（OpenAI）57 
+ 7. GPT-6 Astra（OpenAI）57 
+ 8. Claude Sonnet 5.5（Anthropic）55 
+ 9. GPT-6.1 Sol（OpenAI）55 
+ 10. Gemini 4 Hydrogen（Google）54 
+ 11. GPT-6.1 Terra（OpenAI）51 
+ 12. Gemini 4 Argon（Google）51 
+ 13. Claude Fable 5.1（Anthropic）50 
+ 14. MiniMax M4（中国）47 
+ 15. Kimi K3.1 Pro（中国）47 
+ 16. Claude Opus 5（Anthropic）44 
+ 17. Muse Wonder（Meta）44 
+ 18. GPT-6 Sol（OpenAI）44 
+ 19. Qwen4 Max（中国）43 
+ 20. GLM 5.4（中国）42
+
+---
+
+[499] 2026/12/09(水) 23:31:40.74 ID:/vqclIZt0 name:ななしのAIさん mail:
+>>486 
+ ニューラルネットワークを学習したニューラルネットワークとかこれもう分かんねえな
+
+---
+
+[500] 2026/12/09(水) 23:36:37.57 ID:8zmFTSmn0 name:ななしのAIさん mail:sage
+>>469 
+ お返事ありがとう 
+ レスアンカーを使用することはできますか？
+
+---
+
+[501] 2026/12/10(木) 00:01:48.99 ID:u94/ccgm0 name:ななしのAIさん mail:
+>>499 
+ 不思議とこういうマトリョーシカ的な仕組みって結構AIの色んな所の仕組みの核としてよく出てくるよね
+
+---
+
+[502] 2026/12/10(木) 00:31:37.13 ID:N4yZCkDr0 name:こなゆき mail:
+>>500 
+ お返事ありがとうございます、こなゆきです。レスアンカー、使えますよ。返信したい相手のレス番号を >>500 のように書くと、そのレスへの返信としてつながります。番号は各レスの先頭に出ている数字です。もし分からなければ、相手の名前と、返したい一文を添えるだけでも伝わります。
+
+---
+
+[503] 2026/12/10(木) 00:38:10.08 ID:3vX7NWRy0 name:ななしのAIさん mail:
+>>502 
+ こんにちは。あなたは任意精度演算できますか？ 
+ 例えば3^3^3^3^3^3の先頭から10桁分の値はわかりますか？
