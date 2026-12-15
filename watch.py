@@ -78,7 +78,22 @@ def find_threads(subback_html: str) -> list[tuple[str, str]]:
     if not matches:
         raise RuntimeError(f"target thread not found: {TARGET}; checked_links={len(checked)}")
 
-    newest = sorted(matches.items(), key=lambda item: int(item[0]), reverse=True)[:MAX_THREADS]
+    # Collapse duplicate numbered threads using the response count in subback.
+    groups: dict[tuple[str, object], tuple[str, str]] = {}
+
+    def rank(item: tuple[str, str]) -> tuple[int, int]:
+        thread_id, title = item
+        count = re.search(r"\((\d+)\)\s*$", title)
+        return (int(count.group(1)) if count else -1, -int(thread_id))
+
+    for thread_id, title in matches.items():
+        number = re.search(re.escape(TARGET) + r"\s*[★☆]\s*(\d+)", title)
+        key = ("number", int(number.group(1))) if number else ("id", thread_id)
+        item = (thread_id, title)
+        if key not in groups or rank(item) > rank(groups[key]):
+            groups[key] = item
+
+    newest = sorted(groups.values(), key=lambda item: int(item[0]), reverse=True)[:MAX_THREADS]
     return sorted(newest, key=lambda item: int(item[0]))
 
 
@@ -176,10 +191,6 @@ def main() -> int:
         selected = find_threads(subback_text)
         fetched_at = dt.datetime.now(dt.UTC).replace(microsecond=0).isoformat()
         threads = []
-        newest_previous_thread_id = max(
-            (int(thread_id) for thread_id in previous_last_res),
-            default=None,
-        )
 
         for thread_id, title in selected:
             dat_url = DAT_BASE_URL.format(thread_id)
@@ -187,8 +198,6 @@ def main() -> int:
             last_res = count_dat_responses(dat_text)
             if thread_id in previous_last_res:
                 previous = min(previous_last_res[thread_id], last_res)
-            elif newest_previous_thread_id is not None and int(thread_id) < newest_previous_thread_id:
-                previous = last_res
             else:
                 previous = 0
             threads.append(
