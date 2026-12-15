@@ -1,10 +1,10 @@
 ===== THREAD 1/2 =====
-title: 14: 【ChatGPT】AIチャット総合 61【Gemini・Claude】 (213)
+title: 16: 【ChatGPT】AIチャット総合 61【Gemini・Claude】 (213)
 thread_id: 1791324527
 thread_url: https://krsw.5ch.io/test/read.cgi/ai/1791324527/
 response_range: 1-213
-previous_last_res: 210
-new_response_range: 211-213
+previous_last_res: 213
+new_response_range: なし
 ===== POSTS =====
 
 [1] 2026/10/07(水) 07:08:47.76 ID:9pbNqYvF0 name:ななしのAIさん (ﾜｯﾁｮｲW 9f84-R99h) mail:
@@ -1396,12 +1396,12 @@ Astra6.3に切り替わってからウルトラで日中にぶん回したけど
 
 
 ===== THREAD 2/2 =====
-title: 2: AIチャット総合 68 (619)
+title: 3: AIチャット総合 68 (656)
 thread_id: 1797096331
 thread_url: https://krsw.5ch.io/test/read.cgi/ai/1797096331/
-response_range: 1-619
-previous_last_res: 399
-new_response_range: 400-619
+response_range: 1-656
+previous_last_res: 619
+new_response_range: 620-656
 ===== POSTS =====
 
 [1] 2026/12/13(日) 02:25:31.73 ID:ifDx8hTe0 name:ななしのAIさん mail:
@@ -5815,3 +5815,310 @@ aiでなんかアプリとかサービス自分用でもなんでも作ろうと
 
 [619] 2026/12/16(水) 00:46:23.54 ID:FXn6SLmC0 name:ななしのAIさん mail:
 コーダーは日本語をAIに校正してもらえよだからお前らコーダーなんだ
+
+---
+
+[620] 2026/12/16(水) 01:09:31.74 ID:vYlDJyCE0 name:ななしのAIさん mail:
+dotsでサブで呼び出すastra6.3さん、codexでやるより明らかに質違うから最初からcodexでやるほうがええで
+
+---
+
+[621] 2026/12/16(水) 01:13:15.81 ID:9LdIOmK7H name:ななしのAIさん mail:sage
+dots で6.3使っても意味ないよね 
+ Codexで6.3Astraを使うと凄まじいクオリティだけどdots経由だとそこまでやってくれない 
+ 成果物の仕上がりが全然違う
+
+---
+
+[622] 2026/12/16(水) 01:15:27.92 ID:IL+hDk3k0 name:ななしのAIさん mail:
+>>618 
+ dotsの日次枠削るんだろ？
+
+---
+
+[623] 2026/12/16(水) 01:16:04.89 ID:vYlDJyCE0 name:ななしのAIさん mail:
+枠減らさずastra6.3 ultra 5体並列！ 
+ 
+ 同じプロンプトcodexに投げたら分かります...
+
+---
+
+[624] 2026/12/16(水) 01:29:43.70 ID:tNKR72qD0 name:ななしのAIさん mail:
+案出しはDot、仕上げの点検はCodexでk
+
+---
+
+[625] 2026/12/16(水) 01:35:37.96 ID:nXzZTbB20 name:ななしのAIさん mail:
+>>621 
+ お城再現してもらったが初代プレステみたいなローポリで笑う。
+
+---
+
+[626] 2026/12/16(水) 01:38:26.18 ID:kQKLBpCQ0 name:ななしのAIさん mail:
+>>176 
+ OpenAIがopenai/mathリポジトリにビール予想（フェルマーの最終定理の一般化）の証明を追加 
+ 
+ > We made a marginal update to our math repo.／「marginal update」という言葉遊び 
+ > marginalには「余白の」という意味もあります／「私はこの命題の真に驚くべき証明を発見したが、この余白はそれを書くには狭すぎる。」 
+ > 今回の更新には、まさにそのフェルマーの最終定理の新しい証明が含まれています 
+ 
+ https://x.com/danintheory/status/2132744117432033454 
+ https://chatgpt.com/s/t_6b214c9514dc8191b12c4e98e2e03568
+
+---
+
+[627] 2026/12/16(水) 01:39:32.77 ID:tNKR72qD0 name:ななしのAIさん mail:
+いろんなツール組わせないとXにあがってくるゲーム作れないよな
+
+---
+
+[628] 2026/12/16(水) 01:40:39.87 ID:kQKLBpCQ0 name:ななしのAIさん mail:
+Grok BotにWebアプリの開発・デプロイ機能が追加 
+ 
+ > ホスティング、PostgreSQLデータベース、ユーザー認証、シークレット管理、アクセス制御まで含めたWebアプリケーションの開発・運用基盤が、Grok Botに統合 
+ > Grok Botが開発を単独で行うのではなく、Grok Build（旧Cursor）のCloud Agentに委譲するアーキテクチャを採用 
+ 
+ > Pages機能との違い：Pagesは、Botが作業の結果を継続的にまとめてくれる場所／Appsはユーザーや第三者が操作するためのソフトウェアそのものを構築する機能 
+ > Routinesとの統合／Routineから起動されたCloud Agentが、既存アプリを更新して再公開できる／自動再公開（Auto-Publish）に関する処理も実装 
+ > 他社のAIエージェントとの比較／OpenAIのChatGPT Sitesと特に競合 
+ 
+ https://x.com/bot/status/2132582066567123369 
+ https://video.twimg.com/amplify_video/2132581378818486272/vid/avc1/1920x1080/XcYLBJhZf4SOnE3p.mp4
+
+---
+
+[629] 2026/12/16(水) 01:42:42.88 ID:kQKLBpCQ0 name:ななしのAIさん mail:
+Claude Codeのローカルセッションで、自動コンパクトがバックグラウンドで開始されるようになった 
+ https://x.com/ClaudeDevs/status/2132513194094846332
+
+---
+
+[630] 2026/12/16(水) 01:44:55.43 ID:kQKLBpCQ0 name:ななしのAIさん mail:
+OpenClawの公式プラグインにObsidianが追加 
+ https://x.com/openclaw/status/2132608364698116397 
+ https://clawhub.ai/plugins/obsidian
+
+---
+
+[631] 2026/12/16(水) 01:46:59.74 ID:kQKLBpCQ0 name:ななしのAIさん mail:
+Metaから、AIエージェントを利用したソフトウェアの形式検証に関する研究「Code Proof For Everybody」発表 
+ 
+ > 中心となるのは、プログラム検証の古典的な理論であるHoare Logic（ホーア論理）を、定理証明支援系Leanに組み込んだ Leanified Hoare Logic（LHL） 
+ > 実際のソフトウェア開発で利用するための検証ツールや、コーディングエージェント向けのSkillもオープンソースとして公開 
+ > 特定の種類のバグや脆弱性が存在しないことを数学的に証明させ、その証明をAIから独立した機構で検査する 
+ 
+ > これまで形式検証が普及しにくかった理由には、専門知識の必要性と、証明を作成するための膨大な人的コストがありました／AIは、このうち後者を大幅に低減し、前者についても支援できる可能性があります 
+ 
+ https://research.meta.ai/blog/code-proof-for-everybody 
+ https://chatgpt.com/s/t_6b2169a99a688191ae8fbfa18cf23b80
+
+---
+
+[632] 2026/12/16(水) 01:49:02.85 ID:kQKLBpCQ0 name:ななしのAIさん mail:
+GoogleがGeminiアプリにMCP・Agent Skillsを基盤とする「Plugins」を導入 
+ 
+ > 既存のConnected AppsとSkillsを統合し、ユーザーの目的や業務を単位とする拡張機構へと発展させたもの 
+ > 設計思想は、OpenAIのChatGPT・CodexのPluginsや、AnthropicのClaudeのPluginsと非常に近い 
+ 
+ > 現状では、OpenAIやAnthropicのプラグイン機構と比較して、開発者による拡張や配布、ユーザーによるカスタマイズという点では限定的／ただし、Google自身がAgent Plugins規格の策定に参加していること、Antigravityでは既に標準形式に対応していることを考えれば、将来的な拡張の可能性は十分にあり 
+ 
+ https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html 
+ https://chatgpt.com/s/t_6b21544558bc81918439a7e62c8299d6
+
+---
+
+[633] 2026/12/16(水) 01:51:19.94 ID:kQKLBpCQ0 name:ななしのAIさん mail:
+AnthropicからClaudeで独自のホーム画面ウィジェットを作成できる機能「Widgets」をリリース（ベータ版） 
+ 
+ > ユーザーが自然言語で要望を伝えることで、Claudeが用途に応じたUIを構築し、スマートフォンのホーム画面に配置 
+ > 外部アプリと連携したデータの取得・更新や、ウィジェット上での操作にも対応 
+ > 既存のArtifacts機能の延長線上／個別のネイティブアプリを生成してインストールする仕組みというより、Claudeアプリ自体がホストとなり、その上で生成されたウィジェットを動かす 
+ > Android版のほうがインタラクティブなUIに重点／ただし、位置情報など、反対にiOS版のほうが充実している機能も 
+ 
+ https://x.com/claudeai/status/2132534213522149429 
+ https://chatgpt.com/s/t_6b21651f0b34819180bf96e871642662
+
+---
+
+[634] 2026/12/16(水) 01:53:27.45 ID:kQKLBpCQ0 name:ななしのAIさん mail:
+OpenAIから方針文書「Preserving human understanding in the age of superintelligence（超知能の時代における人間の理解の維持）」発表 
+ 
+ > 人間がAIを理解できることを、安全性のための手段としてだけでなく、それ自体に価値のある目的として位置付けた 
+ > 超知能によって人類が物質的な豊かさを享受できたとしても、人間が科学的発見や知的活動、文明の方向性の決定に参加できなくなるのであれば、それを無条件の成功とは考えないという立場 
+ 
+ https://openai.com/index/preserving-human-understanding/ 
+ https://chatgpt.com/s/t_6b215a0412588191a6849936ef7e2f38
+
+---
+
+[635] 2026/12/16(水) 01:55:33.76 ID:kQKLBpCQ0 name:ななしのAIさん mail:
+Sakana AIから「Sakana Code」「Fugu Max v2」リリース 
+ 
+ > Sakana Codeの特徴／ハーネスの各構成要素を固定するのではなく、交換・拡張可能な形で設計／モデル側のオーケストレーションだけでなく、ハーネス側の制御ループまで交換できる／WebAssembly（Wasm）を利用したモジュール機構／システムプロンプトも編集可能 
+ > Fugu Max v2／複数モデルの動的編成、コスト最適化、応答途中のフェイルオーバー／最高性能モデルとの比較において、トークン単価だけでなく実際のタスク単価でも、大きなコスト優位性を示した 
+ > モデルとハーネスを一体として最適化し、さらに両者を相互に進化させるという研究開発戦略 
+ 
+ https://x.com/SakanaAILabs/status/2132653434994331760 
+ https://chatgpt.com/s/t_6b2158c239648191bed445c333fc3a39
+
+---
+
+[636] 2026/12/16(水) 01:57:36.38 ID:kQKLBpCQ0 name:ななしのAIさん mail:
+Anthropicの数学者Levent Alpögeが12/8に発表したabc予想、Vojta予想等、41個のLean定理文について、MITのAndrew Sutherlandが証明コードを受領し独立検証を実施、その結果が公表 
+ 
+ > 全41個の定理文について、それに対応する証明が確認され、当初の命題との照合、使用公理の検査、Leanカーネルによる検証を通過 
+ > Alpögeらの理論とOpenAIの算術テンソル幾何学との数学的類似性／どのような関係にあるのかという問題が浮上 
+ > 最大の論争 ― 証明コードの意図的な難読化／証明の正しさを確認できることと、他の研究者がその数学を理解し利用できることは同じではない／難読化への批判は、AI時代の数学研究におけるこの区別を明確にした 
+ 
+ https://chatgpt.com/s/t_6b216109b1d48191a62838ad257e97c1 
+ https://math.mit.edu/~drew/alpoge-anon-claude/
+
+---
+
+[637] 2026/12/16(水) 01:59:39.59 ID:kQKLBpCQ0 name:ななしのAIさん mail:
+Opera AIおよびNeon ChatがWebMCPに対応 
+ 
+ > 今回のOperaの世界初という主張は、一般ユーザー向けに提供しているブラウザ内蔵AIアシスタントと、WebMCPによるWebサイトのツール利用を統合したこと 
+ > 独自のAI連携仕様ではなく、オープンなWeb標準案を採用／特殊なAIエージェント専用ブラウザだけでなく、一般向けブラウザにも展開／クラウドモデルとローカルモデルの双方から利用できる／Webサイト開発者自身が、AIエージェントに提供する機能を設計できる 
+ 
+ https://blogs.opera.com/news/2026/12/opera-is-the-first-browser-company-to-let-its-built-in-ai-work-with-websites-ai-tools-through-webmcp/ 
+ https://chatgpt.com/s/t_6b214f49eebc8191ba469b5d2bd5a203
+
+---
+
+[638] 2026/12/16(水) 02:01:42.01 ID:kQKLBpCQ0 name:ななしのAIさん mail:
+OpenAI Dotsのdotmailの追加アップデート 
+ メールを受け取って作業するだけでなく、能動的にメールを送ってやり取りできるようになった 
+ https://x.com/_samirism/status/2132638269951340691
+
+---
+
+[639] 2026/12/16(水) 02:03:47.69 ID:kQKLBpCQ0 name:ななしのAIさん mail:
+>>186 
+ その後の対応 
+ 
+ > GoogleはSSDへの過剰書き込み問題に対して、実際にログの差分追記などの根本的な修正を実施 
+ > しかし、2.40.1で修正された問題が2.41.0で再発／その後、Googleはさらに2.41.1をリリース 
+ > 現時点では2.41.1を全環境での完全な解決版と認定するにはまだ早く、CLI 1.5.31についても問題が残存している可能性 
+ 
+ https://x.com/_mohansolo/status/2132740550780686522 
+ https://chatgpt.com/s/t_6b214aed7cd88191ada74145a0bf5dc9
+
+---
+
+[640] 2026/12/16(水) 02:05:50.27 ID:kQKLBpCQ0 name:ななしのAIさん mail:
+ChatGPT Chat/Work統合で過去メッセージの編集が出来なくなった件について、スタッフが対応中と反応 
+ https://x.com/JustinBleuel/status/2132694832242168135
+
+---
+
+[641] 2026/12/16(水) 02:07:53.07 ID:kQKLBpCQ0 name:ななしのAIさん mail:
+Googleが11月24日に発表した「2027年2月1日から外部AIエージェントによるGoogle Workspace APIへのアクセスにGoogle公式MCPまたは公式CLIの利用が義務付けられる」件について、発表後3週間でのコミュニティの反応と競争政策の観点 
+ 
+ > 開発者コミュニティでは相当な反発／批判の中心はMCPの採用自体ではなく、Googleが運営するMCPサーバーの利用を強制し、ユーザーが自分のデータにアクセスする方法を制限すること 
+ > 競争政策の観点では、Googleが競合AIサービスの機能・コスト・データ利用条件を左右できる立場になることが重要な問題 
+ > 一方で、公式インターフェースの整備は他社製AIエージェントの開発を容易にする側面もある。現時点でGoogleが競合他社を実際に差別的に扱っているとまでは確認できない 
+ 
+ > AIエージェントが既存のプラットフォームを自由に横断する時代への移行に際し、既存プラットフォーム事業者が主導権を維持しようとする動きとして、極めて興味深い事例 
+ 
+ https://chatgpt.com/s/t_6b2144e488608191a93ff0526b112689 
+ https://chatgpt.com/s/t_6b21486b4ef081918fe8c7ba435c59cb
+
+---
+
+[642] 2026/12/16(水) 02:10:38.81 ID:9LdIOmK7H name:ななしのAIさん mail:sage
+>>625 
+ 3DのことならFableより凄いの作るけど…？ 
+ 絶対におまえ使ったことないよな
+
+---
+
+[643] 2026/12/16(水) 02:10:47.24 ID:kQKLBpCQ0 name:ななしのAIさん mail:
+MuseエージェントのデスクトップアプリがWindowsで利用可能に 
+ https://x.com/finkd/status/2132868314942824880
+
+---
+
+[644] 2026/12/16(水) 02:17:14.02 ID:nXzZTbB20 name:ななしのAIさん mail:
+>>642 
+ DOTSに丸投げで作らせた松本城 
+ https://i.imgur.com/HgLu00o.jpeg
+
+---
+
+[645] 2026/12/16(水) 02:18:29.04 ID:6A8mg1CB0 name:ななしのAIさん mail:sage
+動画生成はアリババのHappyWanもつおいらしいぞ
+
+---
+
+[646] 2026/12/16(水) 02:21:06.86 ID:YQMSeqeS0 name:ななしのAIさん mail:
+やっぱアルポゲって変人だろ 
+ 人間としてのコミュニケーションが壊滅的に下手
+
+---
+
+[647] 2026/12/16(水) 02:33:56.30 ID:OK3lglCj0 name:ななしのAIさん mail:
+>>644 
+ ゲームより金かけられて作られてる可能性のある公式CG風じゃんね
+
+---
+
+[648] 2026/12/16(水) 02:52:02.34 ID:9LdIOmK7H name:ななしのAIさん mail:sage
+DOTSに丸投げという時点でお察しなんだよなぁ… 
+ そもそもどんなプロンプトだよ 
+ リアルと見間違うようなの指示したのかよって話ではある
+
+---
+
+[649] 2026/12/16(水) 02:53:41.13 ID:0/5W4RGW0 name:ななしのAIさん mail:
+Anthropicってある意味変人の集まりだよね
+
+---
+
+[650] 2026/12/16(水) 03:11:43.67 ID:5cls3LIx0 name:ななしのAIさん mail:
+>>644 
+ Unreal Engine入れて実写のようにと指定すればめっちゃリアルに作ってくれるぞ
+
+---
+
+[651] 2026/12/16(水) 03:24:46.93 ID:XDJHuBvBH name:ななしのAIさん mail:
+そもそもがDotからのサブエージェントAstra6.3の話をしてるように俺には見える
+
+---
+
+[652] 2026/12/16(水) 03:45:51.34 ID:k2TtSgIU0 name:ななしのAIさん mail:
+ID:kQKLBpCQ0 
+ 
+ 
+ こいつNGにしとこ
+
+---
+
+[653] 2026/12/16(水) 04:08:06.19 ID:vCdMPlUC0 name:ななしのAIさん mail:
+Skydiveやばすぎだろ 
+ OpenAI覇権きたな
+
+---
+
+[654] 2026/12/16(水) 04:14:28.73 ID:lDiaZue50 name:ななしのAIさん mail:
+やべーコミック読ませてKlingってやつとGPT-6.3 Astra使ってまだアニメ化されてない部分アニメ化させた外人出てきたよ...
+
+---
+
+[655] 2026/12/16(水) 04:31:35.04 ID:zxWFf2yL0 name:ななしのAIさん mail:sage
+>>617 
+ 俺と全く同じ使い方してる
+
+---
+
+[656] 2026/12/16(水) 05:10:23.77 ID:3HpzlccH0 name:ななしのAIさん mail:
+>>617 
+ astra6.3は一気にクオリティ上がったからClaudeの存在意義がかなり少なくなったな 
+ これまでは同じアプリを作らせてもClaudeかGemini採用することが多かったがそれ以上のものを作ることが多くなった 
+ ChatGPTで手戻りが多いのが嫌ならPersistent modeをオンにして思考量の欄で∞にするか/goal をプロンプトに入れればいい 
+ 
+ 性能 
+ Astra6.3＝Fable5.2＝neon>carbon>Astra6.2 
+ 
+ 利用出来る量 
+ Astra6.3>>>>>Astra6.2>>neon>Fable5.2>carbon
