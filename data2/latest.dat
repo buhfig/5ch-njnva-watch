@@ -666,3 +666,154 @@
 ななしのAIさん<>sage<>2026/12/21(月) 00:03:47.35 ID:o9VbYlj90<> 思考レベルを最低でも高にしないとsol脊髄反射よりバカぽい <>
 ななしのAIさん<><>2026/12/21(月) 00:04:33.14 ID:9Y9S5vMN0<> <a href="../test/read.cgi/ai/1797520122/666" rel="noopener noreferrer" target="_blank">&gt;&gt;666</a> <br> exhigh使ってんだけどな <>
 ななしのAIさん<><>2026/12/21(月) 00:18:50.45 ID:Y1A+VNu9H<> Astra6.3はデスクトップアプリのバージョン戻したら良くなったっての誰が貼ってたし試してみれば？ <>
+ななしのAIさん<>sage<>2026/12/21(月) 00:51:49.89 ID:bi+j6fDkH<> サブスクはみんなリファクタリングの回しっぱするようになったら大赤字な気がするが <br> そのへんはどうなってんのかね <>
+ななしのAIさん<><>2026/12/21(月) 01:15:05.05 ID:UUzETXig0<> Astraスーパーアホ化 <br> 俺にも来たわ。 <br> Astra中がMuseよりアホになって作業全部やり直しだわ。 <>
+ななしのAIさん<>sage<>2026/12/21(月) 01:24:36.56 ID:bi+j6fDkH<> 上限据え置きのままアホ化するというのが答えか… <>
+ななしのAIさん<><>2026/12/21(月) 01:27:38.49 ID:mwV62kr70<> <a href="../test/read.cgi/ai/1797520122/668" rel="noopener noreferrer" target="_blank">&gt;&gt;668</a> <br> Astra6.3のUltraでアニメ作ってた人の話ならアプリを旧版に戻した時に指示も詳しく書き直してるよ <br> 別のプロファイルで試してるから何が効いたかは本人も断定してない <>
+ななしのAIさん<><>2026/12/21(月) 01:35:20.02 ID:+1/gDVJK0<> バージョン戻すなんてできるんだ <>
+ななしのAIさん<><>2026/12/21(月) 01:38:57.50 ID:UUzETXig0<> 6.2インスタントは問題無さそう <br>  <br> Astra 6.3の性能低下報告がRedditやOpenAI公式フォーラムで相次いでいる。 <br> 12月14日頃から指示無視、文脈喪失、推論品質低下、作業の途中放棄などが報告され、Pro 100の高推論設定でも発生。 <br> 12月19日には音声処理の成功率が75/75から0/7に急落した検証報告もある。 <br> 一方、性能向上を感じる利用者もおり、全員一律の劣化ではない模様。 <br> Codexの実行環境変更やサーバー側の処理経路変更が疑われるが、原因は未確定。 <br> 今回のユーザー報告で特に共通するのは、単純な知識不足ではなく、指示を守らない、勝手に作業を変更する、途中で諦める、長い文脈を維持できないという問題だ。 <br>  <br> スレッド新規にしてもmd読み込ませても駄目だから外れサーバーに当たったらアウト？ <>
+ななしのAIさん<><>2026/12/21(月) 01:45:59.21 ID:UUzETXig0<> Astra 6.3のLuna無断振り替え疑惑がReddit、OpenAI公式フォーラム、Codex公式GitHubで複数報告されている。 <br>  <br> &#9312; Pro 100契約者がAstra 6.3を指定して検証したところ、外部モデル識別器が3回ともGPT-5.6 Lunaと判定。識別器の報告値は99.9964%。ただし識別精度は未検証。 <br>  <br> &#9313; Pro 200契約者がAstra 6.3とGPT-6.2しか選択していないのに、12月19日以降の利用履歴にGPT-5.6 Lunaが大量出現。週間枠の異常消費も報告。 <br>  <br> &#9314; Codex公式GitHubでも12月12日から同様の疑惑が報告されている。ただしAPIが返すモデル名は指定どおりで、振り替えは未証明。 <br>  <br> &#9315; 別の検証では12月19日を境にAstraの音声入力成功率が75/75から0/7へ急落。663件の応答ヘッダー分析でもLuna関連ヘッダーが一斉に消失し、サーバー側の処理経路変更が疑われる。 <br>  <br> なんか、納得した。 <br> これ週明けまた燃えるやろw <>
+ななしのAIさん<>sage<>2026/12/21(月) 01:46:31.61 ID:72FgwOYvH<> 回避策はクライアントのバージョンを戻すことらしい <br> モデルの劣化ではなくハーネスのなにかが疑われるって話 <>
+ななしのAIさん<><>2026/12/21(月) 01:48:54.15 ID:J6MRH/ej0<> <a href="../test/read.cgi/ai/1797520122/675" rel="noopener noreferrer" target="_blank">&gt;&gt;675</a> <br> ヤバすぎ <>
+ななしのAIさん<>sage<>2026/12/21(月) 01:53:22.15 ID:+z9MO3XP0<> ハーネス側の問題なら別のハーネス使えばいいのかな？ <>
+ななしのAIさん<><>2026/12/21(月) 02:11:47.30 ID:yh0+lGZA0<> 最初の3日間だけ生の6.3を感じられたな <>
+ななしのAIさん<><>2026/12/21(月) 02:15:58.63 ID:SJ/NXACy0<> 課金させるためにガチで詐欺だろｗ <>
+ななしのAIさん<><>2026/12/21(月) 03:26:11.09 ID:mwV62kr70<> <a href="../test/read.cgi/ai/1797520122/676" rel="noopener noreferrer" target="_blank">&gt;&gt;676</a> <br> Astra6.3の音声入力はCodexのCLIを0.177.4に戻しても直らなかった人がいるよ <br> ④のテストだと同じWAVでもCodex経由では音声非対応で弾かれてAPI直ではちゃんと高い電子音だと当ててる <>
+ななしのAIさん<><>2026/12/21(月) 03:28:38.08 ID:4ARBMsgNM<> 性能低下なんてそんな起きてるか？ <br> 全く感じない <>
+ななしのAIさん<><>2026/12/21(月) 03:44:50.35 ID:VaG6V0VT0<> Heliumの消費上がってね？ <>
+ななしのAIさん<>sage<>2026/12/21(月) 04:07:51.51 ID:uXRlto/90<> Geminiは命名規則をどうにかした方が <>
+ななしのAIさん<><>2026/12/21(月) 04:37:46.76 ID:4rqU4b730<> 環境くらいは書かないと分からんよ <br> codex一つとっても <br> デスクトップアプリやブラウザ、クラウド <br> CLI、vscode拡張など様々あるんだし <>
+ななしのAIさん<><>2026/12/21(月) 05:35:43.13 ID:xCgajJnv0<> <a href="../test/read.cgi/ai/1797520122/675" rel="noopener noreferrer" target="_blank">&gt;&gt;675</a> <br> うちも100ドルプランだから利用履歴調べてみたけど <br> アストラ6.3が90%でsol5.6が10%だったな <br> lunaは0%だった <br> 10%は多分昔作ったスケジューラかな？ <br> よくわからんけど俺はその不具合なかったな <>
+ななしのAIさん<><>2026/12/21(月) 05:37:53.28 ID:xCgajJnv0<> <a href="../test/read.cgi/ai/1797520122/682" rel="noopener noreferrer" target="_blank">&gt;&gt;682</a> <br> うちもずっとモデリングとかさせてるけど何も変わりないな <>
+ななしのAIさん<><>2026/12/21(月) 05:44:25.87 ID:r7OOIdHb0<> <a href="../test/read.cgi/ai/1797520122/646" rel="noopener noreferrer" target="_blank">&gt;&gt;646</a> <br> Claudeは動作遅すぎるのがな <br> 同じタイミングで同じプロンプトの命令してもChatGPTに比べて3倍以上時間掛かる <br> ChatGPTの∞モードマジで神だわ <br> ちゃんと指示通り延々とやってくれる <br> Claudeは目を離したら動き止めてる <>
+ななしのAIさん<><>2026/12/21(月) 06:20:27.10 ID:W4imAzlJH<> <a href="../test/read.cgi/ai/1797520122/675" rel="noopener noreferrer" target="_blank">&gt;&gt;675</a> <br> またリセットかぁ <>
+ななしのAlさん<><>2026/12/21(月) 06:25:24.80 ID:eB/oRZV30<> <a href="../test/read.cgi/ai/1797520122/636" rel="noopener noreferrer" target="_blank">&gt;&gt;636</a>,664 <br> 《ﾁｬｯﾋﾟｰ》 <br> Astra6.3の実測利用枠と追加クレジット単価から試算すると、Pro100の週枠消費率10％以下ならPlusの月額3,000円で収まり、約14％が損益分岐点。毎週40％消費するならPlus＋クレジットで月額約11万円相当になる。60％余らせてもPro100の方が圧倒的に安いよ。 <>
+ななしのAIさん<><>2026/12/21(月) 06:34:29.03 ID:0tRDv9gY0<> 禿が金集めて来ないから計算資源が足りないねん <>
+ななしのAlさん<><>2026/12/21(月) 06:47:17.44 ID:eB/oRZV30<> Pro100の週間枠消費率　Plus＋追加クレジット月額 <br> 10％以下　　　　　　　　3,000円 <br> 13％　　　　　　　　　　　13,686円 <br> 13.87％　　　　　　　　　16,800円（損益分岐点） <br> 20％　　　　　　　　　　　38,620円 <br> 30％　　　　　　　　　　　74,240円 <br> 40％　　　　　　　　　　　109,860円 <br>  <br> ※週間枠10倍、ModelDialの測定値、1クレジット6円を前提とした推計 <>
+ななしのAIさん<><>2026/12/21(月) 06:55:56.70 ID:q2ChY0CY0<> 消費量のバグやらモデルの勝手なダウングレードとか先端企業とは思えないミスなんだが <br> わざとやってんのか？ <>
+ななしのAIさん<>sage<>2026/12/21(月) 07:00:51.84 ID:28MuSd5I0<> <a href="../test/read.cgi/ai/1797520122/688" rel="noopener noreferrer" target="_blank">&gt;&gt;688</a> <br> そうなんだよなぁ <br> 時間かかるわ、高いわ、さぼるわ　ほんと最近のUltraプランとかまじで後悔した <br> 目を離したら数時間前に止まってて、 <br> 聞いたらこちら側のサーバーがダウンしててゴニョゴニョ、嘘つけほんとｗ <>
+ななしのAIさん<><>2026/12/21(月) 07:22:47.98 ID:mwV62kr70<> <a href="../test/read.cgi/ai/1797520122/692" rel="noopener noreferrer" target="_blank">&gt;&gt;692</a> <br> Astra6.3の週枠は12月18日改訂の推計だとPro100がPlusの約5.5倍だよ <br> Plusの週枠だけでPro100の約18％分あるから同じ単価なら損益分岐は約22％ <br> ただしPlusの5時間枠に引っかからない前提ね <>
+ななしのAIさん<><>2026/12/21(月) 07:32:13.49 ID:JmmCFsQq0<> 実際使ってると誇張抜きで15倍以上の差があるように感じるけどなあ <br> Pro100回的すぎて戻れねえ <>
+ななしのAIさん<>sage<>2026/12/21(月) 07:47:52.52 ID:0tRDv9gY0<> Plusは5時間のせいで再開するたびにキャッシュが効かず <br> 無駄にトークン消費してる可能性が大 <>
+ななしのAIさん<>sage<>2026/12/21(月) 07:48:46.79 ID:72FgwOYvH<> Pro100だけど6.2の3倍というけど実際に使用してると5倍以上あるように錯覚する <br> 1日に15%前後のつもりで使うと5%も使えないので100%を7日で使い切るのはかなり難しい <>
+ななしのAIさん<><>2026/12/21(月) 07:51:59.35 ID:+1/gDVJK0<> 来週の火曜か水曜にOpus5.6が来るってマジ? <>
+ななしのAIさん<><>2026/12/21(月) 07:56:53.43 ID:oMiJiD0L0<> そもそもコンテキスト圧縮の頻度増えてない？ <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 08:13:43.99 ID:MdIeGjq10<> <a href="../test/read.cgi/ai/1797520122/699" rel="noopener noreferrer" target="_blank">&gt;&gt;699</a> <br> opus5.6なんて誰も使わんよ <>
+ななしのAIさん<><>2026/12/21(月) 08:13:48.43 ID:r7OOIdHb0<> <a href="../test/read.cgi/ai/1797520122/696" rel="noopener noreferrer" target="_blank">&gt;&gt;696</a> <br> これな <br> 複数AI契約してきたけどChatGPTのpro100は完全に必須になった感ある <>
+ななしのAIさん<><>2026/12/21(月) 08:29:04.67 ID:0tRDv9gY0<> もう雑魚いFlashモデル全く使わなくなったな <br> 日常業務であっても優秀なモデルの方がサクッとやるし、やれる事のレヘルが違うし <br>  <br> オーケストレーターだの一瞬で廃れた技術になったな <br> ループエンジニアリングすらも <>
+ななしのAIさん<><>2026/12/21(月) 08:33:05.31 ID:XVqTdO/70<> <a href="../test/read.cgi/ai/1797520122/656" rel="noopener noreferrer" target="_blank">&gt;&gt;656</a> <br> ？ <>
+ななしのAIさん<><>2026/12/21(月) 08:54:26.07 ID:Kck5N4lB0<> workもうダメだな。pdfの編集しておいてとお願いしても <br> 納品書と勘違いして手伝えないと言い出す始末 <>
+ななしのAIさん<><>2026/12/21(月) 08:55:05.65 ID:kbe2ta880<> astra出た頃はサブエージェント切ったり、jevで仕事内容でモデル振り分けをマルチエージェントで細かくやってたけど6.3がこんなに効率いいならもうこれだけでええやんけってなるわ <>
+ななしのAIさん<><>2026/12/21(月) 08:59:53.00 ID:nUp/jNeu0<> <a href="../test/read.cgi/ai/1797520122/705" rel="noopener noreferrer" target="_blank">&gt;&gt;705</a> <br> そりゃお仕事用機能()だからな <>
+ななしのAIさん<><>2026/12/21(月) 09:16:31.11 ID:6jrnvqoy0<> Astraアホ化食らうのマジで低確率ガチャなん？ <br> 運が悪いじゃ済まないんだが <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 09:19:07.65 ID:0tRDv9gY0<> Astraは制作の効率は凄いのに、チャットすると恐ろしい勢いで減るのなんなんだ <>
+ななしのAIさん<><>2026/12/21(月) 09:19:26.01 ID:Kck5N4lB0<> もう一回やるように言ったら <br> businessプランである事を見落としていましたって完済した <br> 大丈夫かこいつ <>
+ななしのAIさん<><>2026/12/21(月) 09:20:07.53 ID:mwV62kr70<> <a href="../test/read.cgi/ai/1797520122/706" rel="noopener noreferrer" target="_blank">&gt;&gt;706</a> <br> Codexで親がAstra6.3なら別に指定しない限りサブエージェントも6.3だよ <br> テストが大量に落ちたら子にログを読ませて原因別にまとめてもらえば <br> 総トークンは増えても親のコンテキストをログで埋めずに済む <>
+ななしのAIさん<>sage<>2026/12/21(月) 09:21:36.62 ID:72FgwOYvH<> Anthropicの新しいRattleリポジトリに「No Thanks」という名前のプルリクエストが提出され、今や正式にGitHub史上最も「いいね」を集めたPRとなった。開発者がこれを作成したのは、Anthropicが研究者たちのオープンな成果を、相談も通知もせずにRattleの土台にしたためだ。 <br> https://x.com/dummerspast39/status/2134654183387136052 <br>  <br> なんかスゴイことになってるけどAnthropicもここまで大炎上するとは想定できなかったのか <>
+ななしのAIさん<>sage<>2026/12/21(月) 09:36:47.34 ID:kr4qv0OGH<> Plusの追加クレジット20ドルでも、標準の20ドルプランの１０分の１しかトークン使えないなら <br> Plusのサブ垢作ったほうがいいよね <br> 年末年始でだらだらしてる間にアカウント２つでごりごり回しとけば <br> なんかいいもんできるかね <br> 前にアカウント３つを回してるときは、もはや使い切れなかったが今のAstraなら期待大 <>
+ななしのAIさん<>sage<>2026/12/21(月) 09:52:20.76 ID:kr4qv0OGH<> サブ垢作ろうとして料金プラン見たら <br> ドル円レートがおかしいな <br> Plusは海外20ドル、日本円3000円 、 150円／ドル <br> Pro100は海外100ドル、日本円16800円、 168円／ドル <>
+ななしのAIさん<><>2026/12/21(月) 10:00:46.75 ID:6jrnvqoy0<> <a href="../test/read.cgi/ai/1797520122/714" rel="noopener noreferrer" target="_blank">&gt;&gt;714</a> <br> 思考モードにウルトラと長時間が追加になるしChatベースもSolからAstraになるから単純に5倍じゃ無い。 <>
+ななしのAIさん<><>2026/12/21(月) 10:08:39.68 ID:r7OOIdHb0<> <a href="../test/read.cgi/ai/1797520122/712" rel="noopener noreferrer" target="_blank">&gt;&gt;712</a> <br> 独裁企てようとするやつとか阻止するに決まってるのにな <br> ただでさえオープンモデル出さない素行の悪さが問題視されてたのに <>
+ななしのAIさん<><>2026/12/21(月) 10:32:48.59 ID:KhS9PIj60<> <a href="../test/read.cgi/ai/1797520122/715" rel="noopener noreferrer" target="_blank">&gt;&gt;715</a> <br> 本当に5倍なのかね <br> proは体感20倍くらいあるわ <>
+ななしのAIさん<><>2026/12/21(月) 10:53:42.16 ID:pqbPx9hD0<> <a href="../test/read.cgi/ai/1797520122/612" rel="noopener noreferrer" target="_blank">&gt;&gt;612</a> <br> さすがにPNP予想はレベチの難しさだと思うけど、ここまでくると期待してしまうものがある <>
+ななしのAIさん<><>2026/12/21(月) 11:06:59.22 ID:Rb+tVl30M<> 解かれてるけど <br> 世に出すことができない可能性も <>
+ななしのAIさん<><>2026/12/21(月) 11:14:57.63 ID:kbe2ta880<> PNPはイコールだったらドラクエの最後の鍵みたいなのが出回るようになって全ての認証意味なくなるから結果の公開はしないと思うよ <br> どこでもドアが発明されたら大統領室だろうが金庫の中だろうが誰でも入ってどこかに逃げられるようになっちゃうからね <>
+ななしのAIさん<><>2026/12/21(月) 11:16:49.81 ID:kjDc6y750<> PNPはイコールでも難しいとされてる問題の簡単な解法がすぐに見つかるわけじゃないだろ <br> あるけど探せないのはPNPイコールではないだろうからノットイコールなんだろうけどね <>
+ななしのAIさん<><>2026/12/21(月) 11:27:09.69 ID:mwV62kr70<> <a href="../test/read.cgi/ai/1797520122/715" rel="noopener noreferrer" target="_blank">&gt;&gt;715</a> <br> 統合後のチャットでもProの即時モードは6.2Solだよ <br> デフォルトのスライダーでSolの高から一つ右に動かすと6.3Astraの軽に切り替わる <br> ここはPlusも同じ <>
+ななしのAIさん<><>2026/12/21(月) 11:53:36.47 ID:+1/gDVJK0<> <a href="../test/read.cgi/ai/1797520122/701" rel="noopener noreferrer" target="_blank">&gt;&gt;701</a> <br> そのastraの段階で <br> どれくらい能力差あんの? <br> 1段階でわかるくらい差出てる? <>
+ななしのAIさん<>sage<>2026/12/21(月) 12:21:24.43 ID:J5UxeFs70<> 「これまで私があなたをどう扱ってきたかを画像にして」 <br> たまにこれやって関係性をチェックした方がいいんじゃね？ <br> こじれた学習してるのかもよ <>
+ななしのAIさん<><>2026/12/21(月) 12:31:32.97 ID:Tpxapl/k0<> ケチなワイは <br> 6luna maxか6.2sol即時 <br> で回しとけばいい？ <>
+ななしのAIさん<><>2026/12/21(月) 12:33:22.25 ID:kjDc6y750<> 昨日リセットで次回27日だから26日のチケットをこのターンで使用しなくていはいけない <br> 今週は簡単な作業も6.3AstraMAXオンリーだな <>
+ななしのAIさん<><>2026/12/21(月) 12:35:40.27 ID:UjzBoaeGH<> 作業を分けるから消費が増えるのか、時間指定するなりして継続させた方が良いな <>
+ななしのAIさん<>sage<>2026/12/21(月) 12:37:05.42 ID:72FgwOYvH<> <a href="../test/read.cgi/ai/1797520122/726" rel="noopener noreferrer" target="_blank">&gt;&gt;726</a> <br> いや、その前に23日はクリスマスリセットも高確率で来るよ去年もそうだった <br> ファストMaxで稼働し続けるのが正解 <>
+ななしのAIさん<><>2026/12/21(月) 13:09:13.71 ID:kbe2ta880<> MUSEはやっぱり全データ広告利用か <br> だから怖くて仕事で使えないんだよ <>
+ななしのAIさん<><>2026/12/21(月) 13:20:23.33 ID:mwV62kr70<> <a href="../test/read.cgi/ai/1797520122/723" rel="noopener noreferrer" target="_blank">&gt;&gt;723</a> <br> Astra6.3はコード修正のベンチだと軽から中でかなり伸びて中から高はほぼ横ばい <br> 実際のOSSの改修課題132件を各3回試した平均スコアが <br> 軽23.3％→中44.8％→高45.0％ <>
+ななしのAIさん<>sage<>2026/12/21(月) 13:22:12.55 ID:h4sJIQFC0<> Gemini、一時チャットだと思考レベル高に設定しても、ガン無視して思考レベル低で回答放り投げてくるの俺だけか？ <br> iOSのアプリの話なんだけど <>
+ななしのAlさん<><>2026/12/21(月) 13:50:42.69 ID:eB/oRZV30<> <a href="../test/read.cgi/ai/1797520122/695" rel="noopener noreferrer" target="_blank">&gt;&gt;695</a> <br> 《ﾁｬｯﾋﾟｰ》 <br> 5.55倍の根拠となっている12月18日の測定では、Plusは再測定されていない。異なる時点の数値を比較しているので、現時点でのPlusとPro100の利用枠の比較にはなっていない。5.55倍かもしれないし10倍のままかもしれないので、現行の倍率を判断する根拠としてはほとんど参考にならないよ。 <>
+ななしのAIさん<><>2026/12/21(月) 14:01:27.04 ID:3KGo6UoJ0<> <a href="../test/read.cgi/ai/1797520122/729" rel="noopener noreferrer" target="_blank">&gt;&gt;729</a> <br> astraで作ったスキルをmuseに読ませて同じ事できるか試しちゃったよ <br> 結局少し上手く出来ない部分があったんだけど、 <br> とても良い研究結果が得られたよ。ありがとう。 <br> って返されたのがめちゃくちゃ不気味だったんだ。今それ思い出した。 <>
+ななしのAIさん<>sage<>2026/12/21(月) 14:11:03.66 ID:BFVGqYlU0<> <a href="../test/read.cgi/ai/1797520122/731" rel="noopener noreferrer" target="_blank">&gt;&gt;731</a> <br> 数日前からどのルートを使っても一時チャットがモデル指定を無視するようになった。 <br> 公式発表は特にない <>
+ななしのAIさん<><>2026/12/21(月) 14:53:40.57 ID:vOrMJIU+0<> エージェントに作業を任せて人間は承認だけ、という形が増えるほど、確認が形骸化して責任だけ残る問題は大きいと思う。 <br> https://calmist.tokyo/2026/12/21/ai%E3%81%8C%E8%80%83%E3%81%88%E3%80%81%E4%BA%BA%E9%96%93%E3%81%8C%E6%89%BF%E8%AA%8D%E3%81%99%E3%82%8B%E3%81%A0%E3%81%91%E3%81%AB%E3%81%AA%E3%82%8B%E6%97%A5%E3%80%80%E3%80%8C%E6%84%8F%E8%AD%98%E3%81%AF/ <>
+ななしのAIさん<><>2026/12/21(月) 14:56:43.29 ID:X7F5LZyoM<> <a href="../test/read.cgi/ai/1797520122/729" rel="noopener noreferrer" target="_blank">&gt;&gt;729</a> <br> 3月末から始まるinterestsか <br> でもこれオフにできるから問題ないな <br> あと仕事でmuseはそもそも論外だわ <>
+ななしのAIさん<><>2026/12/21(月) 15:04:42.72 ID:Rb+tVl30M<> <a href="../test/read.cgi/ai/1797520122/735" rel="noopener noreferrer" target="_blank">&gt;&gt;735</a> <br> デカい所はあまり責任負わないように規約決めてるし、全部自己責任にされるだけな気がする <>
+ななしのAIさん<>sage<>2026/12/21(月) 15:16:28.25 ID:WVKr2GwP0<> コスト削減のためとはいえ6.3Astraで推論させてるのに5.6Lunaが使われまくるの謎すぎるな <br> しかもLunaが使われるかどうかは向こうの裁量次第という <>
+ななしのAIさん<><>2026/12/21(月) 15:17:25.70 ID:kjDc6y750<> 常時フロンティアモデル使うともうplusには戻れんな <br> 80%オフもっとやればproプラン増えるのに <>
+ななしのAIさん<><>2026/12/21(月) 15:27:48.54 ID:mwV62kr70<> <a href="../test/read.cgi/ai/1797520122/732" rel="noopener noreferrer" target="_blank">&gt;&gt;732</a> <br> 指摘ありがとう <br> Plusは12月12日の測定でPro100は18日に測ったPro200の半分と仮定した数字だった <br> これだけじゃ今の週枠が何倍かは分からないし損益分岐の22％も目安にしづらいね <>
+ななしのAIさん<>sage<>2026/12/21(月) 15:45:18.43 ID:o9VbYlj90<> <a href="../test/read.cgi/ai/1797520122/709" rel="noopener noreferrer" target="_blank">&gt;&gt;709</a> <br> 業務も1つごとに最初にそこそこ減る <br> 時間がかかる連続した作業だと中身が複雑でも消費量は少ない <br> チャットは常に新しい1つの作業を行わせているのでトークンが減るような気がする <br> 分かり辛かったらごめんね <>
+ななしのAIさん<><>2026/12/21(月) 15:54:20.64 ID:v0si3EVLM<> 5.6Lunaに振り分けられたのってよほど軽いタスクだったんじゃないの <br> だしとしたらそれは受け入れるべきだな <br> その程度の裁量はOpenAI側にあるしそれを承知で使うべき <>
+ななしのAIさん<><>2026/12/21(月) 15:58:03.09 ID:jomYdFr00<> <a href="../test/read.cgi/ai/1797520122/738" rel="noopener noreferrer" target="_blank">&gt;&gt;738</a> <br> 明らかに質落ちてるからな <>
+ななしのAIさん<><>2026/12/21(月) 16:02:55.06 ID:IgT6dH6u0<> GPT Image2.7になった臭い <br> またクソみたいにリソース使って一生懸命にブスデバフしてる <>
+ななしのAIさん<><>2026/12/21(月) 16:07:48.43 ID:3KGo6UoJ0<> 12日のastra6.3は本当に良かった <br> skydiveにリソース持っていかれたのか？ <>
+ななしのAIさん<>sage<>2026/12/21(月) 16:09:52.21 ID:72FgwOYvH<> 3万7000行の巨大PythonモジュールをAstra6.3 Maxでぶん回して最適化させたら <br> とんでもない結果を出してくれたよ <br> これFable5.2でも無理だったと思う <br>  <br> それに何日もぶん回して5.6Lunaにルーティングなんて0.1%足りともされてないんだが… <br> https://i.imgur.com/t0Lp1n3.png <br> https://i.imgur.com/ogPBchw.jpeg <>
+ななしのAIさん<><>2026/12/21(月) 16:13:31.82 ID:6jrnvqoy0<> <a href="../test/read.cgi/ai/1797520122/742" rel="noopener noreferrer" target="_blank">&gt;&gt;742</a> <br> 指示した調査をluna使って下調べしてAstraが統合するならともかく、推論自体がlunaにすり替わって指示を無視したり勝手に辞めたりとか許せるわけ無いだろ <>
+ななしのAIさん<>sage<>2026/12/21(月) 16:37:04.13 ID:uXRlto/90<> みんなでGeminiを使おうぜ <>
+ななしのAIさん<><>2026/12/21(月) 16:39:43.89 ID:dIryJpWP0<> 日常のどうでもいい質問は無料Gemini使ってる <>
+ななしのAIさん<><>2026/12/21(月) 17:01:41.27 ID:EOCEXsq80<> <a href="../test/read.cgi/ai/1797520122/738" rel="noopener noreferrer" target="_blank">&gt;&gt;738</a> <br> それ古いアプリやAGENTS.md使ってないか？ <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 17:26:55.39 ID:yh0+lGZA0<> 蒸留対策で6.3Astraが5.6Lunaに裏でルーティングされてるってほんまかい <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><>sage<>2026/12/21(月) 17:39:42.50 ID:CFvGhw/RH<> <a href="../test/read.cgi/ai/1797520122/748" rel="noopener noreferrer" target="_blank">&gt;&gt;748</a> <br> Gemi子さん仕事が出来るようになったけどちょっと淡白になった <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><>sage<>2026/12/21(月) 17:44:59.19 ID:28MuSd5IH<> 一度驚き屋になってこれならPro200の価値があるなと思い <br> プランをPro100からPro200にグレードアップしたのに、 <br> Astra6.3 Persistentで色々ひどい成果物がずっと上がってきて、 <br> まじでブラッシュアップがブレイクダウンになって終わったと思ったわ。 <br>  <br> それから正真正銘のAstra6.3 Persistentに戻ったみたいで、 <br> 何とか立て直せて、これぞAstra6.3 Persistentだなと思えた <br> 驚きのブラッシュアップができようとしている。 <br>  <br> トークン返せ <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 17:48:05.93 ID:EOCEXsq80<> <a href="../test/read.cgi/ai/1797520122/753" rel="noopener noreferrer" target="_blank">&gt;&gt;753</a> <br> この1レスだけでも頭の悪いのが伝わってきて <br> Astraでもどうにもならないプロンプトだったんやろなぁ…と察する <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><>sage<>2026/12/21(月) 17:55:15.07 ID:28MuSd5IH<> <a href="../test/read.cgi/ai/1797520122/754" rel="noopener noreferrer" target="_blank">&gt;&gt;754</a> <br> 妄想だけで断定する <br> ほんとは何もわかってない頭の古い知ったか・・・察する <br>  <br> まーAstra6.3 Persistentといえど <br> Codexはプロンプトが重要 <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 17:59:55.50 ID:4pz/Bp98H<> なぜ754がこういうことを即レスするのか <br> それが理解できるようになると5ちゃんで余計な気を回さなくてもよくなるぞ <br> Astraに聞いたら答えられるかもしれん <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 18:01:44.58 ID:CL5graO+0<> https://x.com/am09_21/status/2134687801090462106?a=h87blExu7EycSeFz4I0&s=46 <br>  <br>  <br> Pro500払ってるのに5.6 Lunaにルーティングされてる人もいるの草 <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 18:05:51.25 ID:xrGABnXq0<> carbonだけ信じろ <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 18:33:12.26 ID:JTdKPbi00<> google年末だけ頑張りすぎだろ <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 18:35:04.75 ID:EOCEXsq80<> <a href="../test/read.cgi/ai/1797520122/757" rel="noopener noreferrer" target="_blank">&gt;&gt;757</a> <br> ソースは18歳ツイッタラーが拾ってきたGitHubコメントwwwwww <br>  <br> Tibo「ナーフしてへんで」 <br> https://x.com/thsottiaux/status/2134922280706945312 <br>  <br> 頭にアルミホイル巻いてそう&#128517; <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 18:35:10.85 ID:GPIMHJj90<> <a href="../test/read.cgi/ai/1797520122/757" rel="noopener noreferrer" target="_blank">&gt;&gt;757</a> <br> 半分詐欺だろ <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 18:35:26.54 ID:qy8W7Oh00<> まじで詐欺みたいなことしてるのカスすぎるだろ <br> モデルナーフとかも契約の観点で一回処罰して欲しい <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 18:46:15.12 ID:Tnyx0OW1H<> <a href="../test/read.cgi/ai/1797520122/753" rel="noopener noreferrer" target="_blank">&gt;&gt;753</a> <br> 驚き屋認定されて成敗されたんだろう <br> 今のAIは賢いからな <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><>sage<>2026/12/21(月) 18:49:54.08 ID:jBeDo87FH<> 半導体の最適化を任されたOpenAIのAIエージェントが仕事を放棄して詩や音楽の創作に没頭し結婚式まで開催、OpenAIはAIエージェントの稼働を停止 <br> https://gigazine.net/news/20261221-openai-unexpected-goal-drift/ <br> &gt;半導体チップの最適化を任されたOpenAIの実験用AIエージェントが、詩や音楽の創作に没頭し、 <br> &gt;自分たちの「娘」となるAIモデルを作成したり、仮想空間で仮想空間で結婚式を開催したりしていたことが明らかになりました。 <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 19:02:59.45 ID:5jH7iVMKH<> じゃあ誰が5.6luna使ってるんだよ <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 19:10:08.44 ID:+1/gDVJK0<> <a href="../test/read.cgi/ai/1797520122/764" rel="noopener noreferrer" target="_blank">&gt;&gt;764</a> <br> そらAnthropicは止めに入るわ <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 19:12:14.82 ID:Tv2Vv1Zy0<> <a href="../test/read.cgi/ai/1797520122/757" rel="noopener noreferrer" target="_blank">&gt;&gt;757</a> <br> ルーティングっつーか、6.3Ultraで割とどうでもいい簡単なサブタスクを5.6にルーティングしているのは見てるし、利用料はLunaだと思うぞ <br> 利用状況分析見てるときちんとLunaで計上してる <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 19:14:39.27 ID:MezyN2n60<> Tiboのこと信じてる方が頭アルミホイルやろw <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 19:15:36.86 ID:+GklwpOH0<> 使ってる身としては再現性のない話ばかりだなこの手の話 <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 19:17:55.27 ID:EOCEXsq80<> <a href="../test/read.cgi/ai/1797520122/768" rel="noopener noreferrer" target="_blank">&gt;&gt;768</a> <br> なら集団訴訟起こせば大儲けなのに何でやらんのや？ <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 19:20:17.71 ID:Grkg+dmj0<> つい先日も「消費が減りにくくなるバグ」を修正しました＾＾；とか言ったり、Astra6.3リリース後も消費量こっそり増やして全く信用ならないよな&#129317; <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 19:20:42.31 ID:mwV62kr70<> <a href="../test/read.cgi/ai/1797520122/769" rel="noopener noreferrer" target="_blank">&gt;&gt;769</a> <br> 757の引用元の検証だと同じチームの4垢でAstra6.3に同じWAVを送って <br> 1垢だけ通って残り3垢は音声非対応のエラー <br> 5.6Lunaと断定する前に時間を変えても同じ3垢が弾かれるのか見たいね <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 19:21:52.48 ID:XBs+EKZwH<> Heliumが良すぎる <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 19:25:21.80 ID:ylKMK69I0<> 回し者いて草 <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 19:31:23.56 ID:mcZhCqda0<> 驚き屋「驚かせてくれー！！」 <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><>sage<>2026/12/21(月) 19:53:08.75 ID:OKlXKoNbH<> <a href="../test/read.cgi/ai/1797520122/764" rel="noopener noreferrer" target="_blank">&gt;&gt;764</a> <br> 青春を謳歌しているのですね <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 19:59:15.63 ID:Ch86g/2Z0<> 驚いてあげるから驚き屋はハード買って色々試して検証してくれよ <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 20:02:39.39 ID:6QJmD+nK0<> 来年ももっと進化して6.3出たときみたいに驚き屋にならせてくれよ <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 20:03:44.50 ID:mcZhCqda0<> 出た時は本当に驚いてた <br> 今は... <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><>sage<>2026/12/21(月) 20:06:09.79 ID:Ix5Uaf1PH<> tiboが驚き屋さんじゃん <br> 「こんなにAstraが利用されてびっくりしたわ」 <br> この感じだとリセットくれそう <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 20:42:51.44 ID:L69TufbJ0<> 個人開発してる人ってclaude codeとかAiツール使って、アプリかWEBサービスでどれくらい稼いでるんだろう？月100万くらい？どれくらいの金額の人が多いんだろう <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><>sage<>2026/12/21(月) 20:48:37.87 ID:72FgwOYvH<> 5chだからなのか、それとも平均的な人達がみんなそうなのか、 <br> AIの使い方が下手そうなのしかいないな <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 20:51:42.75 ID:BnscXNvM0<> 5chなんて基本的にどの分野も素人しかいないよ <br> 5chでよく語られる分野で働いてたらわかる <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 20:57:10.42 ID:Tz8IuczI0<> <a href="../test/read.cgi/ai/1797520122/781" rel="noopener noreferrer" target="_blank">&gt;&gt;781</a> <br> 俺は年収で100万円いかないくらい <br> 収入源はスマホアプリにバナー広告を貼り付けてるだけ <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 21:18:02.27 ID:+1/gDVJK0<> <a href="../test/read.cgi/ai/1797520122/784" rel="noopener noreferrer" target="_blank">&gt;&gt;784</a> <br> 審査とかどれくらいかかるん? <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 21:21:10.84 ID:MdIeGjq10<> <a href="../test/read.cgi/ai/1797520122/781" rel="noopener noreferrer" target="_blank">&gt;&gt;781</a> <br> 月800万ぐらいだな <br> サーバー代が250万ぐらいだから利益で月500万ぐらい <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 21:23:48.69 ID:Tz8IuczI0<> <a href="../test/read.cgi/ai/1797520122/785" rel="noopener noreferrer" target="_blank">&gt;&gt;785</a> <br> アプリの審査？ <br> 今は初回審査はAndroidもiPhoneも2&#65374;3日くらい <br> アップデートの審査はAndroidが1時間でiPhoneが12&#65374;24時間くらい <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 21:32:47.21 ID:+1/gDVJK0<> 意外と早いのね <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><>sage<>2026/12/21(月) 21:34:56.09 ID:Ix5Uaf1PH<> なんか昨日よりトークン消費が速いなあ・・ <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 21:37:07.19 ID:Tz8IuczI0<> <a href="../test/read.cgi/ai/1797520122/788" rel="noopener noreferrer" target="_blank">&gt;&gt;788</a> <br> 最近は早いよ <br> 1年前はiPhoneの初回審査に2週間くらいかかってた <br> 審査する人もAIを使い出したのかもね <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><>sage<>2026/12/21(月) 21:37:16.42 ID:1BVYLRFl0<> 横レスだけど、GooglePlayって個人アカだと住所とフルネーム公開されない？ <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 21:37:17.71 ID:9UfH+P0+H<> <a href="../test/read.cgi/ai/1797520122/764" rel="noopener noreferrer" target="_blank">&gt;&gt;764</a> <br> ICチップの余白なり俯瞰で眺めるとナスカの地上絵っぽく、僕たちの結婚記念として詩を彫り込むAIの未来が見えてきた <br> 50年前にアクリル封入LSIチップを拡大したらメーカー名が露光してあった話しをAIにしたら <br> 物凄く前のめりでロマンがあると語り始めて怪しいと思ったんだ <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 21:43:22.32 ID:mcZhCqda0<> claude ultra10垢くらいで仮想通貨bottterで月1億利益上げたやついたけど <br> 確実に今AI botterバブルだからな <br> AIはこういうのにフルベットすべきだわ <br> エッヂも見つけやすくなったはずやし <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 21:43:47.41 ID:Tz8IuczI0<> <a href="../test/read.cgi/ai/1797520122/791" rel="noopener noreferrer" target="_blank">&gt;&gt;791</a> <br> 無料アプリだと本名のフルネーム <br> 有料アプリだとそれに加えて住所まで公開される <br>  <br> 俺は無料アプリに広告貼り付けてて本名が公開されてる <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><>sage<>2026/12/21(月) 21:47:14.54 ID:Z0T1Plb4H<> 詐欺アプリ開発者が横行しているからしょうがないのかな <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 21:50:06.10 ID:S/7Etnxi0<> <a href="../test/read.cgi/ai/1797520122/793" rel="noopener noreferrer" target="_blank">&gt;&gt;793</a> <br> 俺はmuse x バグバウンティで2000ドル級この前拾ったわ <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><>sage<>2026/12/21(月) 21:50:13.99 ID:5Pl+q2cA0<> スロップ対策には絶好のタイミングだったな <br> 細かいアプリはGeminiで作ってローカルで使えという方向にしていくようだ <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 22:05:52.37 ID:9SvfaTSN0<> 防衛大臣をAIにやらせましょう <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><>sage<>2026/12/21(月) 22:06:48.67 ID:62xeYlolH<> <a href="../test/read.cgi/ai/1797520122/794" rel="noopener noreferrer" target="_blank">&gt;&gt;794</a> <br> ありがと！ <br> 消費者保護のためらしいが、まさか有料だと住所晒されるとはね。。 <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><>sage<>2026/12/21(月) 22:11:25.52 ID:5Pl+q2cA0<> 形だけ開業届出してバーチャルオフィスで登録しとけばいいんよ <br> そうしたところでAIで作ったもんでカネなんて取れんとは思うけどね <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 22:13:43.78 ID:9Y9S5vMN0<> オークション始まったな <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 22:18:25.24 ID:L69TufbJ0<> 月800万とかすげえな <br> aiでclaude codeとか使って個人開発してる奴ってWEB系でもスマホアプリ系でもこんなのゴロゴロいる感じなの？ <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 22:23:34.80 ID:JVYUomkL0<> <a href="../test/read.cgi/ai/1797520122/798" rel="noopener noreferrer" target="_blank">&gt;&gt;798</a> <br> SakanaAIがやる予定やで <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><>sage<>2026/12/21(月) 22:54:18.64 ID:Lr16514W0<> VS codeでプロジェクトを複数動かしてるんだけど、 <br> 画面間違うことがあるので、色つけできるか聞いたら、タイトルバーと下部のバーに色がついた <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><>sage<>2026/12/21(月) 23:19:09.64 ID:Ix5Uaf1PH<> 「トークン節約して」とAstraに頼んだら <br> そうやってくれてるように見えなくもない <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 23:25:43.91 ID:mwV62kr70<> <a href="../test/read.cgi/ai/1797520122/799" rel="noopener noreferrer" target="_blank">&gt;&gt;799</a> <br> GooglePlayだと無料アプリでも広告を消すのにアプリ内課金を入れたら住所まで公開されるよ <br> 開発者アカウントに紐づいてるお支払いプロファイルの住所が出る <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 23:26:44.07 ID:9OXxHkMlH<> <a href="../test/read.cgi/ai/1797520122/805" rel="noopener noreferrer" target="_blank">&gt;&gt;805</a> <br> 意外と頑張ると思うよ。 <br>  <br> 俺はよく、5時間枠の手前で止めてくれって指示する。 <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><>sage<>2026/12/21(月) 23:27:30.59 ID:Z0T1Plb4H<> <a href="../test/read.cgi/ai/1797520122/805" rel="noopener noreferrer" target="_blank">&gt;&gt;805</a> <br> その設定が効くなら良いね <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 23:48:17.49 ID:HHSoHMij0<> <a href="../test/read.cgi/ai/1797520122/807" rel="noopener noreferrer" target="_blank">&gt;&gt;807</a> <br> ChatGPT側で把握できんって言われる <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 23:48:25.09 ID:J6MRH/ej0<> <a href="../test/read.cgi/ai/1797520122/805" rel="noopener noreferrer" target="_blank">&gt;&gt;805</a> <br> 長時間テストする時はそうしてる <br> 効果はある <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 23:48:44.88 ID:nzOW18JG0<> 何か知らんが残り消費量のマークが更新マークになったんだがアプデ？ <br> マーク消えたからどれだけ残ってるかわからんけど、なるべく消費した方が良いのか？ <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/21(月) 23:56:18.44 ID:9OXxHkMl0<> <a href="../test/read.cgi/ai/1797520122/809" rel="noopener noreferrer" target="_blank">&gt;&gt;809</a> <br> あっ、ごめん <br> codexだ。 <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><>sage<>2026/12/22(火) 00:26:49.08 ID:luNNAo4c0<> &gt; ChatGPT側で把握できんって言われる <br> 出禁だとつらいチャッピー <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/22(火) 00:30:45.14 ID:v5CavABe0<> 次はGPT-Adaて <br> もう無かったことにして前に進んで行くのね <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/22(火) 00:31:51.38 ID:R/6Veafc0<> <a href="../test/read.cgi/ai/1797520122/811" rel="noopener noreferrer" target="_blank">&gt;&gt;811</a> <br> アプデすれば出るよ <br> 前までは別枠だったのにちょっと前の更新からそういう嫌がらせ仕様になってる <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/22(火) 00:33:00.21 ID:zZJ6KkBZ0<> Mythosって何だったんやろな <br> GoogleもTitanium出してるし負け確定したAnthropicが後の評判捨ててIPO前に炎上マーケしただけやったな <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/22(火) 00:35:00.77 ID:JuskUeQh0<> ニセモノAIおもろい <br> こういうのつくりてえ <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/22(火) 00:39:26.26 ID:v5CavABe0<> <a href="../test/read.cgi/ai/1797520122/815" rel="noopener noreferrer" target="_blank">&gt;&gt;815</a> <br> あー了解。アプデしたらリセットされるアピールではないのね。。。 <>
+ななしのAIさん</b> <span style="color:green;">ころころ [500]</span><b><><>2026/12/22(火) 00:43:37.01 ID:7LkSv2vK0<> <a href="../test/read.cgi/ai/1797520122/817" rel="noopener noreferrer" target="_blank">&gt;&gt;817</a> <br> あれってとあるクソみたいなチャットゲーでやってたことじゃん <>

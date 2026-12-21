@@ -1,31 +1,31 @@
 {
   "target": "なんJNVA部",
   "subback_url": "https://fate.5ch.io/liveuranus/subback.html",
-  "fetched_at_utc": "2026-12-20T15:50:15+00:00",
+  "fetched_at_utc": "2026-12-21T15:50:15+00:00",
   "thread_count": 2,
   "threads": [
     {
-      "title": "42: なんJNVA部★728 (1002)",
-      "thread_id": "1797429525",
-      "thread_url": "https://fate.5ch.io/test/read.cgi/liveuranus/1797429525/",
-      "dat_url": "https://fate.5ch.io/liveuranus/dat/1797429525.dat",
-      "last_res": 1002,
-      "previous_last_res": 870,
-      "new_res_start": 871,
-      "new_res_end": 1002,
-      "new_res_count": 132
+      "title": "54: なんJNVA部★727 (1)",
+      "thread_id": "1797217320",
+      "thread_url": "https://fate.5ch.io/test/read.cgi/liveuranus/1797217320/",
+      "dat_url": "https://fate.5ch.io/liveuranus/dat/1797217320.dat",
+      "last_res": 1,
+      "previous_last_res": 0,
+      "new_res_start": 1,
+      "new_res_end": 1,
+      "new_res_count": 1
     },
     {
-      "title": "3: なんJNVA部★729 (194)",
+      "title": "2: なんJNVA部★729 (473)",
       "thread_id": "1797735591",
       "thread_url": "https://fate.5ch.io/test/read.cgi/liveuranus/1797735591/",
       "dat_url": "https://fate.5ch.io/liveuranus/dat/1797735591.dat",
-      "last_res": 194,
-      "previous_last_res": 0,
-      "new_res_start": 1,
-      "new_res_end": 194,
-      "new_res_count": 194
+      "last_res": 473,
+      "previous_last_res": 194,
+      "new_res_start": 195,
+      "new_res_end": 473,
+      "new_res_count": 279
     }
   ],
-  "new_res_count_total": 326
+  "new_res_count_total": 280
 }
