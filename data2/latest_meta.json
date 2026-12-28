@@ -1,31 +1,31 @@
 {
   "target": "AIチャット総合",
   "subback_url": "https://krsw.5ch.io/ai/subback.html",
-  "fetched_at_utc": "2026-12-27T15:50:13+00:00",
+  "fetched_at_utc": "2026-12-28T15:50:15+00:00",
   "thread_count": 2,
   "threads": [
     {
-      "title": "4: AIチャット総合 70 (989)",
+      "title": "24: AIチャット総合 70 (1002)",
       "thread_id": "1797950347",
       "thread_url": "https://krsw.5ch.io/test/read.cgi/ai/1797950347/",
       "dat_url": "https://krsw.5ch.io/ai/dat/1797950347.dat",
-      "last_res": 989,
-      "previous_last_res": 809,
-      "new_res_start": 810,
-      "new_res_end": 989,
-      "new_res_count": 180
+      "last_res": 1002,
+      "previous_last_res": 989,
+      "new_res_start": 990,
+      "new_res_end": 1002,
+      "new_res_count": 13
     },
     {
-      "title": "1: AIチャット総合 71 (12)",
+      "title": "4: AIチャット総合 71 (186)",
       "thread_id": "1798379541",
       "thread_url": "https://krsw.5ch.io/test/read.cgi/ai/1798379541/",
       "dat_url": "https://krsw.5ch.io/ai/dat/1798379541.dat",
-      "last_res": 12,
-      "previous_last_res": 0,
-      "new_res_start": 1,
-      "new_res_end": 12,
-      "new_res_count": 12
+      "last_res": 186,
+      "previous_last_res": 12,
+      "new_res_start": 13,
+      "new_res_end": 186,
+      "new_res_count": 174
     }
   ],
-  "new_res_count_total": 192
+  "new_res_count_total": 187
 }
